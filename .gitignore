@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Generated outputs (but keep the committed raw ECB extract)
+dashboard.html
+*.csv
+!data/ecb_pay_raw.csv
+
+# OS / editor
+.DS_Store
+.vscode/

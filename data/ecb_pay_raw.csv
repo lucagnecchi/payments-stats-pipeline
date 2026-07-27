@@ -1,0 +1,439 @@
+KEY,FREQ,REF_AREA,COUNT_AREA,TYP_TRNSCTN,RL_TRNSCTN,FRD_TYP,TRANSFORMATION,UNIT_MEASURE,TIME_PERIOD,OBS_VALUE,OBS_STATUS,CONF_STATUS,PRE_BREAK_VALUE,COMMENT_OBS,TIME_FORMAT,BREAKS,COMMENT_TS,COMPILING_ORG,DISS_ORG,TIME_PER_COLLECT,COVERAGE,DATA_COMP,DECIMALS,METHOD_REF,TITLE,TITLE_COMPL,UNIT,UNIT_MULT
+PAY.H.U2.W0.CHQ.1._Z.N.EUR,H,U2,W0,CHQ,1,_Z,N,EUR,2022-S1,640574.2398708899,A,F,,,P6M,,,,,S,,,3,,"Cheques, received","Cheques, received",EUR,6
+PAY.H.U2.W0.CHQ.1._Z.N.EUR,H,U2,W0,CHQ,1,_Z,N,EUR,2022-S2,1289865.85491145,A,F,,,P6M,,,,,S,,,3,,"Cheques, received","Cheques, received",EUR,6
+PAY.H.U2.W0.CHQ.1._Z.N.EUR,H,U2,W0,CHQ,1,_Z,N,EUR,2023-S1,580233.6593717501,A,F,,,P6M,,,,,S,,,3,,"Cheques, received","Cheques, received",EUR,6
+PAY.H.U2.W0.CHQ.1._Z.N.EUR,H,U2,W0,CHQ,1,_Z,N,EUR,2023-S2,557997.3926615999,A,F,,,P6M,,,,,S,,,3,,"Cheques, received","Cheques, received",EUR,6
+PAY.H.U2.W0.CHQ.1._Z.N.EUR,H,U2,W0,CHQ,1,_Z,N,EUR,2024-S1,487086.64177184994,A,F,,,P6M,,,,,S,,,3,,"Cheques, received","Cheques, received",EUR,6
+PAY.H.U2.W0.CHQ.1._Z.N.EUR,H,U2,W0,CHQ,1,_Z,N,EUR,2024-S2,472341.67627751,A,F,,,P6M,,,,,S,,,3,,"Cheques, received","Cheques, received",EUR,6
+PAY.H.U2.W0.CHQ.1._Z.N.EUR,H,U2,W0,CHQ,1,_Z,N,EUR,2025-S1,430538.9881429799,A,F,,,P6M,,,,,S,,,3,,"Cheques, received","Cheques, received",EUR,6
+PAY.H.U2.W0.CHQ.1._Z.N.EUR,H,U2,W0,CHQ,1,_Z,N,EUR,2025-S2,413348.97371333,P,F,,,P6M,,,,,S,,,3,,"Cheques, received","Cheques, received",EUR,6
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_PNT,H,U2,W0,CHQ,1,_Z,N,EUR_R_PNT,2022-S1,1117.6058846463643,A,F,,,P6M,,,,,S,,,2,,"Cheques, received, average value per cheque","Cheques, received, average value per cheque",EUR_R_PNT,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_PNT,H,U2,W0,CHQ,1,_Z,N,EUR_R_PNT,2022-S2,2140.410765027235,A,F,,,P6M,,,,,S,,,2,,"Cheques, received, average value per cheque","Cheques, received, average value per cheque",EUR_R_PNT,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_PNT,H,U2,W0,CHQ,1,_Z,N,EUR_R_PNT,2023-S1,1127.8056695652936,A,F,,,P6M,,,,,S,,,2,,"Cheques, received, average value per cheque","Cheques, received, average value per cheque",EUR_R_PNT,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_PNT,H,U2,W0,CHQ,1,_Z,N,EUR_R_PNT,2023-S2,1134.6582778160373,A,F,,,P6M,,,,,S,,,2,,"Cheques, received, average value per cheque","Cheques, received, average value per cheque",EUR_R_PNT,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_PNT,H,U2,W0,CHQ,1,_Z,N,EUR_R_PNT,2024-S1,1082.2639904989992,A,F,,,P6M,,,,,S,,,2,,"Cheques, received, average value per cheque","Cheques, received, average value per cheque",EUR_R_PNT,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_PNT,H,U2,W0,CHQ,1,_Z,N,EUR_R_PNT,2024-S2,1086.064233914969,A,F,,,P6M,,,,,S,,,2,,"Cheques, received, average value per cheque","Cheques, received, average value per cheque",EUR_R_PNT,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_PNT,H,U2,W0,CHQ,1,_Z,N,EUR_R_PNT,2025-S1,1131.2856989787456,A,F,,,P6M,,,,,S,,,2,,"Cheques, received, average value per cheque","Cheques, received, average value per cheque",EUR_R_PNT,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_PNT,H,U2,W0,CHQ,1,_Z,N,EUR_R_PNT,2025-S2,1128.910862313418,P,F,,,P6M,,,,,S,,,2,,"Cheques, received, average value per cheque","Cheques, received, average value per cheque",EUR_R_PNT,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_POP,H,U2,W0,CHQ,1,_Z,N,EUR_R_POP,2022-S1,1831.8183783648665,A,F,,,P6M,,,,,S,,,2,,"Cheques per capita, received","Cheques per capita, received",EUR_R_POP,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_POP,H,U2,W0,CHQ,1,_Z,N,EUR_R_POP,2022-S2,3742.722371865031,A,F,,,P6M,,,,,S,,,2,,"Cheques per capita, received","Cheques per capita, received",EUR_R_POP,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_POP,H,U2,W0,CHQ,1,_Z,N,EUR_R_POP,2023-S1,1660.5960619793386,A,F,,,P6M,,,,,S,,,2,,"Cheques per capita, received","Cheques per capita, received",EUR_R_POP,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_POP,H,U2,W0,CHQ,1,_Z,N,EUR_R_POP,2023-S2,1592.4573703215572,A,F,,,P6M,,,,,S,,,2,,"Cheques per capita, received","Cheques per capita, received",EUR_R_POP,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_POP,H,U2,W0,CHQ,1,_Z,N,EUR_R_POP,2024-S1,1387.8320619126894,A,F,,,P6M,,,,,S,,,2,,"Cheques per capita, received","Cheques per capita, received",EUR_R_POP,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_POP,H,U2,W0,CHQ,1,_Z,N,EUR_R_POP,2024-S2,1342.9773962788877,A,F,,,P6M,,,,,S,,,2,,"Cheques per capita, received","Cheques per capita, received",EUR_R_POP,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_POP,H,U2,W0,CHQ,1,_Z,N,EUR_R_POP,2025-S1,1222.796427099008,A,F,,,P6M,,,,,S,,,2,,"Cheques per capita, received","Cheques per capita, received",EUR_R_POP,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_POP,H,U2,W0,CHQ,1,_Z,N,EUR_R_POP,2025-S2,1171.9803281851923,P,F,,,P6M,,,,,S,,,2,,"Cheques per capita, received","Cheques per capita, received",EUR_R_POP,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_TT,H,U2,W0,CHQ,1,_Z,N,EUR_R_TT,2022-S1,0.5534733947666202,A,F,,,P6M,,,,,S,,,2,,"Cheques as share of total payment transactions, received","Cheques as share of total payment transactions, received",EUR_R_TT,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_TT,H,U2,W0,CHQ,1,_Z,N,EUR_R_TT,2022-S2,1.050715905758933,A,F,,,P6M,,,,,S,,,2,,"Cheques as share of total payment transactions, received","Cheques as share of total payment transactions, received",EUR_R_TT,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_TT,H,U2,W0,CHQ,1,_Z,N,EUR_R_TT,2023-S1,0.5170885138086808,A,F,,,P6M,,,,,S,,,2,,"Cheques as share of total payment transactions, received","Cheques as share of total payment transactions, received",EUR_R_TT,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_TT,H,U2,W0,CHQ,1,_Z,N,EUR_R_TT,2023-S2,0.4978755392230974,A,F,,,P6M,,,,,S,,,2,,"Cheques as share of total payment transactions, received","Cheques as share of total payment transactions, received",EUR_R_TT,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_TT,H,U2,W0,CHQ,1,_Z,N,EUR_R_TT,2024-S1,0.4334141855398562,A,F,,,P6M,,,,,S,,,2,,"Cheques as share of total payment transactions, received","Cheques as share of total payment transactions, received",EUR_R_TT,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_TT,H,U2,W0,CHQ,1,_Z,N,EUR_R_TT,2024-S2,0.4070410746983883,A,F,,,P6M,,,,,S,,,2,,"Cheques as share of total payment transactions, received","Cheques as share of total payment transactions, received",EUR_R_TT,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_TT,H,U2,W0,CHQ,1,_Z,N,EUR_R_TT,2025-S1,0.3794110497500389,A,F,,,P6M,,,,,S,,,2,,"Cheques as share of total payment transactions, received","Cheques as share of total payment transactions, received",EUR_R_TT,0
+PAY.H.U2.W0.CHQ.1._Z.N.EUR_R_TT,H,U2,W0,CHQ,1,_Z,N,EUR_R_TT,2025-S2,0.3514664142188552,P,F,,,P6M,,,,,S,,,2,,"Cheques as share of total payment transactions, received","Cheques as share of total payment transactions, received",EUR_R_TT,0
+PAY.H.U2.W0.CHQ.1._Z.N.PN,H,U2,W0,CHQ,1,_Z,N,PN,2022-S1,573.1664880000002,A,F,,,P6M,,,,,S,,,3,,"Cheques, received","Cheques, received",PN,6
+PAY.H.U2.W0.CHQ.1._Z.N.PN,H,U2,W0,CHQ,1,_Z,N,PN,2022-S2,602.6253820000002,A,F,,,P6M,,,,,S,,,3,,"Cheques, received","Cheques, received",PN,6
+PAY.H.U2.W0.CHQ.1._Z.N.PN,H,U2,W0,CHQ,1,_Z,N,PN,2023-S1,514.480176,A,F,,,P6M,,,,,S,,,3,,"Cheques, received","Cheques, received",PN,6
+PAY.H.U2.W0.CHQ.1._Z.N.PN,H,U2,W0,CHQ,1,_Z,N,PN,2023-S2,491.7757209999999,A,F,,,P6M,,,,,S,,,3,,"Cheques, received","Cheques, received",PN,6
+PAY.H.U2.W0.CHQ.1._Z.N.PN,H,U2,W0,CHQ,1,_Z,N,PN,2024-S1,450.0626889999999,A,F,,,P6M,,,,,S,,,3,,"Cheques, received","Cheques, received",PN,6
+PAY.H.U2.W0.CHQ.1._Z.N.PN,H,U2,W0,CHQ,1,_Z,N,PN,2024-S2,434.911363,A,F,,,P6M,,,,,S,,,3,,"Cheques, received","Cheques, received",PN,6
+PAY.H.U2.W0.CHQ.1._Z.N.PN,H,U2,W0,CHQ,1,_Z,N,PN,2025-S1,380.574941,A,F,,,P6M,,,,,S,,,3,,"Cheques, received","Cheques, received",PN,6
+PAY.H.U2.W0.CHQ.1._Z.N.PN,H,U2,W0,CHQ,1,_Z,N,PN,2025-S2,366.14846,P,F,,,P6M,,,,,S,,,3,,"Cheques, received","Cheques, received",PN,6
+PAY.H.U2.W0.CHQ.1._Z.N.PN_R_POP,H,U2,W0,CHQ,1,_Z,N,PN_R_POP,2022-S1,1.6628407368480185,A,F,,,P6M,,,,,S,,,2,,"Cheques per capita, received","Cheques per capita, received",PN_R_POP,0
+PAY.H.U2.W0.CHQ.1._Z.N.PN_R_POP,H,U2,W0,CHQ,1,_Z,N,PN_R_POP,2022-S2,1.7486000505222687,A,F,,,P6M,,,,,S,,,2,,"Cheques per capita, received","Cheques per capita, received",PN_R_POP,0
+PAY.H.U2.W0.CHQ.1._Z.N.PN_R_POP,H,U2,W0,CHQ,1,_Z,N,PN_R_POP,2023-S1,1.472413294942387,A,F,,,P6M,,,,,S,,,2,,"Cheques per capita, received","Cheques per capita, received",PN_R_POP,0
+PAY.H.U2.W0.CHQ.1._Z.N.PN_R_POP,H,U2,W0,CHQ,1,_Z,N,PN_R_POP,2023-S2,1.4034686931352411,A,F,,,P6M,,,,,S,,,2,,"Cheques per capita, received","Cheques per capita, received",PN_R_POP,0
+PAY.H.U2.W0.CHQ.1._Z.N.PN_R_POP,H,U2,W0,CHQ,1,_Z,N,PN_R_POP,2024-S1,1.2823415304363974,A,F,,,P6M,,,,,S,,,2,,"Cheques per capita, received","Cheques per capita, received",PN_R_POP,0
+PAY.H.U2.W0.CHQ.1._Z.N.PN_R_POP,H,U2,W0,CHQ,1,_Z,N,PN_R_POP,2024-S2,1.2365542979330195,A,F,,,P6M,,,,,S,,,2,,"Cheques per capita, received","Cheques per capita, received",PN_R_POP,0
+PAY.H.U2.W0.CHQ.1._Z.N.PN_R_POP,H,U2,W0,CHQ,1,_Z,N,PN_R_POP,2025-S1,1.0808909086386156,A,F,,,P6M,,,,,S,,,2,,"Cheques per capita, received","Cheques per capita, received",PN_R_POP,0
+PAY.H.U2.W0.CHQ.1._Z.N.PN_R_POP,H,U2,W0,CHQ,1,_Z,N,PN_R_POP,2025-S2,1.0381513433075793,P,F,,,P6M,,,,,S,,,2,,"Cheques per capita, received","Cheques per capita, received",PN_R_POP,0
+PAY.H.U2.W0.CHQ.1._Z.N.PN_R_TT,H,U2,W0,CHQ,1,_Z,N,PN_R_TT,2022-S1,0.724356388184053,A,F,,,P6M,,,,,S,,,2,,"Cheques as share of total payment transactions, received","Cheques as share of total payment transactions, received",PN_R_TT,0
+PAY.H.U2.W0.CHQ.1._Z.N.PN_R_TT,H,U2,W0,CHQ,1,_Z,N,PN_R_TT,2022-S2,0.7053596666317824,A,F,,,P6M,,,,,S,,,2,,"Cheques as share of total payment transactions, received","Cheques as share of total payment transactions, received",PN_R_TT,0
+PAY.H.U2.W0.CHQ.1._Z.N.PN_R_TT,H,U2,W0,CHQ,1,_Z,N,PN_R_TT,2023-S1,0.5994830931973812,A,F,,,P6M,,,,,S,,,2,,"Cheques as share of total payment transactions, received","Cheques as share of total payment transactions, received",PN_R_TT,0
+PAY.H.U2.W0.CHQ.1._Z.N.PN_R_TT,H,U2,W0,CHQ,1,_Z,N,PN_R_TT,2023-S2,0.5468466640641694,A,F,,,P6M,,,,,S,,,2,,"Cheques as share of total payment transactions, received","Cheques as share of total payment transactions, received",PN_R_TT,0
+PAY.H.U2.W0.CHQ.1._Z.N.PN_R_TT,H,U2,W0,CHQ,1,_Z,N,PN_R_TT,2024-S1,0.5008548176740334,A,F,,,P6M,,,,,S,,,2,,"Cheques as share of total payment transactions, received","Cheques as share of total payment transactions, received",PN_R_TT,0
+PAY.H.U2.W0.CHQ.1._Z.N.PN_R_TT,H,U2,W0,CHQ,1,_Z,N,PN_R_TT,2024-S2,0.4449455763511978,A,F,,,P6M,,,,,S,,,2,,"Cheques as share of total payment transactions, received","Cheques as share of total payment transactions, received",PN_R_TT,0
+PAY.H.U2.W0.CHQ.1._Z.N.PN_R_TT,H,U2,W0,CHQ,1,_Z,N,PN_R_TT,2025-S1,0.3893532775533959,A,F,,,P6M,,,,,S,,,2,,"Cheques as share of total payment transactions, received","Cheques as share of total payment transactions, received",PN_R_TT,0
+PAY.H.U2.W0.CHQ.1._Z.N.PN_R_TT,H,U2,W0,CHQ,1,_Z,N,PN_R_TT,2025-S2,0.3491266909409182,P,F,,,P6M,,,,,S,,,2,,"Cheques as share of total payment transactions, received","Cheques as share of total payment transactions, received",PN_R_TT,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR,H,U2,W0,CP0,1,_Z,N,EUR,2022-S1,1274188.3917677896,A,F,,,P6M,,,,,S,,,3,,Card paymentssent,Card paymentssent,EUR,6
+PAY.H.U2.W0.CP0.1._Z.N.EUR,H,U2,W0,CP0,1,_Z,N,EUR,2022-S2,1457950.8119618,A,F,,,P6M,,,,,S,,,3,,Card paymentssent,Card paymentssent,EUR,6
+PAY.H.U2.W0.CP0.1._Z.N.EUR,H,U2,W0,CP0,1,_Z,N,EUR,2023-S1,1449458.78920681,A,F,,,P6M,,,,,S,,,3,,Card paymentssent,Card paymentssent,EUR,6
+PAY.H.U2.W0.CP0.1._Z.N.EUR,H,U2,W0,CP0,1,_Z,N,EUR,2023-S2,1576702.12767142,A,F,,,P6M,,,,,S,,,3,,Card paymentssent,Card paymentssent,EUR,6
+PAY.H.U2.W0.CP0.1._Z.N.EUR,H,U2,W0,CP0,1,_Z,N,EUR,2024-S1,1557799.7889651698,A,F,,,P6M,,,,,S,,,3,,Card paymentssent,Card paymentssent,EUR,6
+PAY.H.U2.W0.CP0.1._Z.N.EUR,H,U2,W0,CP0,1,_Z,N,EUR,2024-S2,1726268.43519733,A,F,,,P6M,,,,,S,,,3,,Card paymentssent,Card paymentssent,EUR,6
+PAY.H.U2.W0.CP0.1._Z.N.EUR,H,U2,W0,CP0,1,_Z,N,EUR,2025-S1,1684607.8009058298,A,F,,,P6M,,,,,S,,,3,,Card paymentssent,Card paymentssent,EUR,6
+PAY.H.U2.W0.CP0.1._Z.N.EUR,H,U2,W0,CP0,1,_Z,N,EUR,2025-S2,1846110.5852290208,P,F,,,P6M,,,,,S,,,3,,Card paymentssent,Card paymentssent,EUR,6
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_PNT,H,U2,W0,CP0,1,_Z,N,EUR_R_PNT,2022-S1,40.36379879668229,A,F,,,P6M,,,,,S,,,2,,"Card paymentssent, average value per card payment","Card paymentssent, average value per card payment",EUR_R_PNT,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_PNT,H,U2,W0,CP0,1,_Z,N,EUR_R_PNT,2022-S2,40.62442934271937,A,F,,,P6M,,,,,S,,,2,,"Card paymentssent, average value per card payment","Card paymentssent, average value per card payment",EUR_R_PNT,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_PNT,H,U2,W0,CP0,1,_Z,N,EUR_R_PNT,2023-S1,38.99917049728279,A,F,,,P6M,,,,,S,,,2,,"Card paymentssent, average value per card payment","Card paymentssent, average value per card payment",EUR_R_PNT,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_PNT,H,U2,W0,CP0,1,_Z,N,EUR_R_PNT,2023-S2,38.82958036185244,A,F,,,P6M,,,,,S,,,2,,"Card paymentssent, average value per card payment","Card paymentssent, average value per card payment",EUR_R_PNT,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_PNT,H,U2,W0,CP0,1,_Z,N,EUR_R_PNT,2024-S1,38.716134548712766,A,F,,,P6M,,,,,S,,,2,,"Card paymentssent, average value per card payment","Card paymentssent, average value per card payment",EUR_R_PNT,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_PNT,H,U2,W0,CP0,1,_Z,N,EUR_R_PNT,2024-S2,38.94832963943592,A,F,,,P6M,,,,,S,,,2,,"Card paymentssent, average value per card payment","Card paymentssent, average value per card payment",EUR_R_PNT,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_PNT,H,U2,W0,CP0,1,_Z,N,EUR_R_PNT,2025-S1,38.37643154021104,A,F,,,P6M,,,,,S,,,2,,"Card paymentssent, average value per card payment","Card paymentssent, average value per card payment",EUR_R_PNT,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_PNT,H,U2,W0,CP0,1,_Z,N,EUR_R_PNT,2025-S2,38.61209503266045,P,F,,,P6M,,,,,S,,,2,,"Card paymentssent, average value per card payment","Card paymentssent, average value per card payment",EUR_R_PNT,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_POP,H,U2,W0,CP0,1,_Z,N,EUR_R_POP,2022-S1,3729.396894930934,A,F,,,P6M,,,,,S,,,2,,Card payments per capitasent,Card payments per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_POP,H,U2,W0,CP0,1,_Z,N,EUR_R_POP,2022-S2,4230.443887037247,A,F,,,P6M,,,,,S,,,2,,Card payments per capitasent,Card payments per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_POP,H,U2,W0,CP0,1,_Z,N,EUR_R_POP,2023-S1,4148.269440218824,A,F,,,P6M,,,,,S,,,2,,Card payments per capitasent,Card payments per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_POP,H,U2,W0,CP0,1,_Z,N,EUR_R_POP,2023-S2,4499.718022042333,A,F,,,P6M,,,,,S,,,2,,Card payments per capitasent,Card payments per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_POP,H,U2,W0,CP0,1,_Z,N,EUR_R_POP,2024-S1,4438.562481003825,A,F,,,P6M,,,,,S,,,2,,Card payments per capitasent,Card payments per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_POP,H,U2,W0,CP0,1,_Z,N,EUR_R_POP,2024-S2,4908.18321739128,A,F,,,P6M,,,,,S,,,2,,Card payments per capitasent,Card payments per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_POP,H,U2,W0,CP0,1,_Z,N,EUR_R_POP,2025-S1,4784.54322777075,A,F,,,P6M,,,,,S,,,2,,Card payments per capitasent,Card payments per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_POP,H,U2,W0,CP0,1,_Z,N,EUR_R_POP,2025-S2,5234.330861175408,P,F,,,P6M,,,,,S,,,2,,Card payments per capitasent,Card payments per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_TT,H,U2,W0,CP0,1,_Z,N,EUR_R_TT,2022-S1,1.0753925035763088,A,F,,,P6M,,,,,S,,,2,,Card payments as share of total payment transactionssent,Card payments as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_TT,H,U2,W0,CP0,1,_Z,N,EUR_R_TT,2022-S2,1.2000943456145896,A,F,,,P6M,,,,,S,,,2,,Card payments as share of total payment transactionssent,Card payments as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_TT,H,U2,W0,CP0,1,_Z,N,EUR_R_TT,2023-S1,1.28492654613721,A,F,,,P6M,,,,,S,,,2,,Card payments as share of total payment transactionssent,Card payments as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_TT,H,U2,W0,CP0,1,_Z,N,EUR_R_TT,2023-S2,1.3997405809674748,A,F,,,P6M,,,,,S,,,2,,Card payments as share of total payment transactionssent,Card payments as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_TT,H,U2,W0,CP0,1,_Z,N,EUR_R_TT,2024-S1,1.378205932355148,A,F,,,P6M,,,,,S,,,2,,Card payments as share of total payment transactionssent,Card payments as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_TT,H,U2,W0,CP0,1,_Z,N,EUR_R_TT,2024-S2,1.4777208858078008,A,F,,,P6M,,,,,S,,,2,,Card payments as share of total payment transactionssent,Card payments as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_TT,H,U2,W0,CP0,1,_Z,N,EUR_R_TT,2025-S1,1.4474315818539625,A,F,,,P6M,,,,,S,,,2,,Card payments as share of total payment transactionssent,Card payments as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.CP0.1._Z.N.EUR_R_TT,H,U2,W0,CP0,1,_Z,N,EUR_R_TT,2025-S2,1.567147945632129,P,F,,,P6M,,,,,S,,,2,,Card payments as share of total payment transactionssent,Card payments as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.CP0.1._Z.N.PN,H,U2,W0,CP0,1,_Z,N,PN,2022-S1,31567.603391000004,A,F,,,P6M,,,,,S,,,3,,Card paymentssent,Card paymentssent,PN,6
+PAY.H.U2.W0.CP0.1._Z.N.PN,H,U2,W0,CP0,1,_Z,N,PN,2022-S2,35888.524111000006,A,F,,,P6M,,,,,S,,,3,,Card paymentssent,Card paymentssent,PN,6
+PAY.H.U2.W0.CP0.1._Z.N.PN,H,U2,W0,CP0,1,_Z,N,PN,2023-S1,37166.40048299999,A,F,,,P6M,,,,,S,,,3,,Card paymentssent,Card paymentssent,PN,6
+PAY.H.U2.W0.CP0.1._Z.N.PN,H,U2,W0,CP0,1,_Z,N,PN,2023-S2,40605.695786,A,F,,,P6M,,,,,S,,,3,,Card paymentssent,Card paymentssent,PN,6
+PAY.H.U2.W0.CP0.1._Z.N.PN,H,U2,W0,CP0,1,_Z,N,PN,2024-S1,40236.449406,A,F,,,P6M,,,,,S,,,3,,Card paymentssent,Card paymentssent,PN,6
+PAY.H.U2.W0.CP0.1._Z.N.PN,H,U2,W0,CP0,1,_Z,N,PN,2024-S2,44322.014607000005,A,F,,,P6M,,,,,S,,,3,,Card paymentssent,Card paymentssent,PN,6
+PAY.H.U2.W0.CP0.1._Z.N.PN,H,U2,W0,CP0,1,_Z,N,PN,2025-S1,43896.937086,A,F,,,P6M,,,,,S,,,3,,Card paymentssent,Card paymentssent,PN,6
+PAY.H.U2.W0.CP0.1._Z.N.PN,H,U2,W0,CP0,1,_Z,N,PN,2025-S2,47811.71764100001,P,F,,,P6M,,,,,S,,,3,,Card paymentssent,Card paymentssent,PN,6
+PAY.H.U2.W0.CP0.1._Z.N.PN_R_POP,H,U2,W0,CP0,1,_Z,N,PN_R_POP,2022-S1,92.14582497502964,A,F,,,P6M,,,,,S,,,2,,Card payments per capitasent,Card payments per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CP0.1._Z.N.PN_R_POP,H,U2,W0,CP0,1,_Z,N,PN_R_POP,2022-S2,104.13546615874913,A,F,,,P6M,,,,,S,,,2,,Card payments per capitasent,Card payments per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CP0.1._Z.N.PN_R_POP,H,U2,W0,CP0,1,_Z,N,PN_R_POP,2023-S1,106.36814545857708,A,F,,,P6M,,,,,S,,,2,,Card payments per capitasent,Card payments per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CP0.1._Z.N.PN_R_POP,H,U2,W0,CP0,1,_Z,N,PN_R_POP,2023-S2,115.88376645097654,A,F,,,P6M,,,,,S,,,2,,Card payments per capitasent,Card payments per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CP0.1._Z.N.PN_R_POP,H,U2,W0,CP0,1,_Z,N,PN_R_POP,2024-S1,114.64374046482384,A,F,,,P6M,,,,,S,,,2,,Card payments per capitasent,Card payments per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CP0.1._Z.N.PN_R_POP,H,U2,W0,CP0,1,_Z,N,PN_R_POP,2024-S2,126.01781033561068,A,F,,,P6M,,,,,S,,,2,,Card payments per capitasent,Card payments per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CP0.1._Z.N.PN_R_POP,H,U2,W0,CP0,1,_Z,N,PN_R_POP,2025-S1,124.67400005019957,A,F,,,P6M,,,,,S,,,2,,Card payments per capitasent,Card payments per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CP0.1._Z.N.PN_R_POP,H,U2,W0,CP0,1,_Z,N,PN_R_POP,2025-S2,135.5619490925808,P,F,,,P6M,,,,,S,,,2,,Card payments per capitasent,Card payments per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CP0.1._Z.N.PN_R_TT,H,U2,W0,CP0,1,_Z,N,PN_R_TT,2022-S1,51.18859540341415,A,F,,,P6M,,,,,S,,,2,,Card payments as share of total payment transactionssent,Card payments as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.CP0.1._Z.N.PN_R_TT,H,U2,W0,CP0,1,_Z,N,PN_R_TT,2022-S2,53.574875656716905,A,F,,,P6M,,,,,S,,,2,,Card payments as share of total payment transactionssent,Card payments as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.CP0.1._Z.N.PN_R_TT,H,U2,W0,CP0,1,_Z,N,PN_R_TT,2023-S1,54.55329621539773,A,F,,,P6M,,,,,S,,,2,,Card payments as share of total payment transactionssent,Card payments as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.CP0.1._Z.N.PN_R_TT,H,U2,W0,CP0,1,_Z,N,PN_R_TT,2023-S2,55.922214238635206,A,F,,,P6M,,,,,S,,,2,,Card payments as share of total payment transactionssent,Card payments as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.CP0.1._Z.N.PN_R_TT,H,U2,W0,CP0,1,_Z,N,PN_R_TT,2024-S1,55.61222071301564,A,F,,,P6M,,,,,S,,,2,,Card payments as share of total payment transactionssent,Card payments as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.CP0.1._Z.N.PN_R_TT,H,U2,W0,CP0,1,_Z,N,PN_R_TT,2024-S2,56.75966366374468,A,F,,,P6M,,,,,S,,,2,,Card payments as share of total payment transactionssent,Card payments as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.CP0.1._Z.N.PN_R_TT,H,U2,W0,CP0,1,_Z,N,PN_R_TT,2025-S1,56.46059562456615,A,F,,,P6M,,,,,S,,,2,,Card payments as share of total payment transactionssent,Card payments as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.CP0.1._Z.N.PN_R_TT,H,U2,W0,CP0,1,_Z,N,PN_R_TT,2025-S2,57.27754879297401,P,F,,,P6M,,,,,S,,,2,,Card payments as share of total payment transactionssent,Card payments as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR,H,U2,W0,CT0,1,_Z,N,EUR,2022-S1,111812000.60096876,A,F,,,P6M,,,,,S,,,3,,Credit transferssent,Credit transferssent,EUR,6
+PAY.H.U2.W0.CT0.1._Z.N.EUR,H,U2,W0,CT0,1,_Z,N,EUR,2022-S2,113996490.79874444,A,F,,,P6M,,,,,S,,,3,,Credit transferssent,Credit transferssent,EUR,6
+PAY.H.U2.W0.CT0.1._Z.N.EUR,H,U2,W0,CT0,1,_Z,N,EUR,2023-S1,104860352.20558794,A,F,,,P6M,,,,,S,,,3,,Credit transferssent,Credit transferssent,EUR,6
+PAY.H.U2.W0.CT0.1._Z.N.EUR,H,U2,W0,CT0,1,_Z,N,EUR,2023-S2,104605978.67704128,A,F,,,P6M,,,,,S,,,3,,Credit transferssent,Credit transferssent,EUR,6
+PAY.H.U2.W0.CT0.1._Z.N.EUR,H,U2,W0,CT0,1,_Z,N,EUR,2024-S1,104770872.14527184,A,F,,,P6M,,,,,S,,,3,,Credit transferssent,Credit transferssent,EUR,6
+PAY.H.U2.W0.CT0.1._Z.N.EUR,H,U2,W0,CT0,1,_Z,N,EUR,2024-S2,108235356.88496608,A,F,,,P6M,,,,,S,,,3,,Credit transferssent,Credit transferssent,EUR,6
+PAY.H.U2.W0.CT0.1._Z.N.EUR,H,U2,W0,CT0,1,_Z,N,EUR,2025-S1,107680080.13812056,A,F,,,P6M,,,,,S,,,3,,Credit transferssent,Credit transferssent,EUR,6
+PAY.H.U2.W0.CT0.1._Z.N.EUR,H,U2,W0,CT0,1,_Z,N,EUR,2025-S2,108924689.15476324,P,F,,,P6M,,,,,S,,,3,,Credit transferssent,Credit transferssent,EUR,6
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_PNT,H,U2,W0,CT0,1,_Z,N,EUR_R_PNT,2022-S1,8145.748555845893,A,F,,,P6M,,,,,S,,,2,,"Credit transferssent, average value per credit transfer","Credit transferssent, average value per credit transfer",EUR_R_PNT,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_PNT,H,U2,W0,CT0,1,_Z,N,EUR_R_PNT,2022-S2,7885.231372797778,A,F,,,P6M,,,,,S,,,2,,"Credit transferssent, average value per credit transfer","Credit transferssent, average value per credit transfer",EUR_R_PNT,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_PNT,H,U2,W0,CT0,1,_Z,N,EUR_R_PNT,2023-S1,7075.98123741006,A,F,,,P6M,,,,,S,,,2,,"Credit transferssent, average value per credit transfer","Credit transferssent, average value per credit transfer",EUR_R_PNT,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_PNT,H,U2,W0,CT0,1,_Z,N,EUR_R_PNT,2023-S2,6790.972034638719,A,F,,,P6M,,,,,S,,,2,,"Credit transferssent, average value per credit transfer","Credit transferssent, average value per credit transfer",EUR_R_PNT,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_PNT,H,U2,W0,CT0,1,_Z,N,EUR_R_PNT,2024-S1,6605.137109039429,A,F,,,P6M,,,,,S,,,2,,"Credit transferssent, average value per credit transfer","Credit transferssent, average value per credit transfer",EUR_R_PNT,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_PNT,H,U2,W0,CT0,1,_Z,N,EUR_R_PNT,2024-S2,6514.422147101344,A,F,,,P6M,,,,,S,,,2,,"Credit transferssent, average value per credit transfer","Credit transferssent, average value per credit transfer",EUR_R_PNT,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_PNT,H,U2,W0,CT0,1,_Z,N,EUR_R_PNT,2025-S1,6376.790856577047,A,F,,,P6M,,,,,S,,,2,,"Credit transferssent, average value per credit transfer","Credit transferssent, average value per credit transfer",EUR_R_PNT,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_PNT,H,U2,W0,CT0,1,_Z,N,EUR_R_PNT,2025-S2,6124.017523434078,P,F,,,P6M,,,,,S,,,2,,"Credit transferssent, average value per credit transfer","Credit transferssent, average value per credit transfer",EUR_R_PNT,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_POP,H,U2,W0,CT0,1,_Z,N,EUR_R_POP,2022-S1,321117.5714427241,A,F,,,P6M,,,,,S,,,2,,Credit transfers per capitasent,Credit transfers per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_POP,H,U2,W0,CT0,1,_Z,N,EUR_R_POP,2022-S2,330776.42516233376,A,F,,,P6M,,,,,S,,,2,,Credit transfers per capitasent,Credit transfers per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_POP,H,U2,W0,CT0,1,_Z,N,EUR_R_POP,2023-S1,300104.4236539231,A,F,,,P6M,,,,,S,,,2,,Credit transfers per capitasent,Credit transfers per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_POP,H,U2,W0,CT0,1,_Z,N,EUR_R_POP,2023-S2,298532.8675630167,A,F,,,P6M,,,,,S,,,2,,Credit transfers per capitasent,Credit transfers per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_POP,H,U2,W0,CT0,1,_Z,N,EUR_R_POP,2024-S1,298518.5037898665,A,F,,,P6M,,,,,S,,,2,,Credit transfers per capitasent,Credit transfers per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_POP,H,U2,W0,CT0,1,_Z,N,EUR_R_POP,2024-S2,307738.3281531301,A,F,,,P6M,,,,,S,,,2,,Credit transfers per capitasent,Credit transfers per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_POP,H,U2,W0,CT0,1,_Z,N,EUR_R_POP,2025-S1,305827.85970338515,A,F,,,P6M,,,,,S,,,2,,Credit transfers per capitasent,Credit transfers per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_POP,H,U2,W0,CT0,1,_Z,N,EUR_R_POP,2025-S2,308837.3288948914,P,F,,,P6M,,,,,S,,,2,,Credit transfers per capitasent,Credit transfers per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_TT,H,U2,W0,CT0,1,_Z,N,EUR_R_TT,2022-S1,94.36735417855276,A,F,,,P6M,,,,,S,,,2,,Credit transfers as share of total payment transactionssent,Credit transfers as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_TT,H,U2,W0,CT0,1,_Z,N,EUR_R_TT,2022-S2,93.83481452532246,A,F,,,P6M,,,,,S,,,2,,Credit transfers as share of total payment transactionssent,Credit transfers as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_TT,H,U2,W0,CT0,1,_Z,N,EUR_R_TT,2023-S1,92.9573515229021,A,F,,,P6M,,,,,S,,,2,,Credit transfers as share of total payment transactionssent,Credit transfers as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_TT,H,U2,W0,CT0,1,_Z,N,EUR_R_TT,2023-S2,92.86550122331464,A,F,,,P6M,,,,,S,,,2,,Credit transfers as share of total payment transactionssent,Credit transfers as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_TT,H,U2,W0,CT0,1,_Z,N,EUR_R_TT,2024-S1,92.69216657460008,A,F,,,P6M,,,,,S,,,2,,Credit transfers as share of total payment transactionssent,Credit transfers as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_TT,H,U2,W0,CT0,1,_Z,N,EUR_R_TT,2024-S2,92.65166656047474,A,F,,,P6M,,,,,S,,,2,,Credit transfers as share of total payment transactionssent,Credit transfers as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_TT,H,U2,W0,CT0,1,_Z,N,EUR_R_TT,2025-S1,92.51978332563463,A,F,,,P6M,,,,,S,,,2,,Credit transfers as share of total payment transactionssent,Credit transfers as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.CT0.1._Z.N.EUR_R_TT,H,U2,W0,CT0,1,_Z,N,EUR_R_TT,2025-S2,92.46526410893688,P,F,,,P6M,,,,,S,,,2,,Credit transfers as share of total payment transactionssent,Credit transfers as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.CT0.1._Z.N.PN,H,U2,W0,CT0,1,_Z,N,PN,2022-S1,13726.424260999996,A,F,,,P6M,,,,,S,,,3,,Credit transferssent,Credit transferssent,PN,6
+PAY.H.U2.W0.CT0.1._Z.N.PN,H,U2,W0,CT0,1,_Z,N,PN,2022-S2,14456.962061,A,F,,,P6M,,,,,S,,,3,,Credit transferssent,Credit transferssent,PN,6
+PAY.H.U2.W0.CT0.1._Z.N.PN,H,U2,W0,CT0,1,_Z,N,PN,2023-S1,14819.195909000002,A,F,,,P6M,,,,,S,,,3,,Credit transferssent,Credit transferssent,PN,6
+PAY.H.U2.W0.CT0.1._Z.N.PN,H,U2,W0,CT0,1,_Z,N,PN,2023-S2,15403.682734,A,F,,,P6M,,,,,S,,,3,,Credit transferssent,Credit transferssent,PN,6
+PAY.H.U2.W0.CT0.1._Z.N.PN,H,U2,W0,CT0,1,_Z,N,PN,2024-S1,15862.028360000002,A,F,,,P6M,,,,,S,,,3,,Credit transferssent,Credit transferssent,PN,6
+PAY.H.U2.W0.CT0.1._Z.N.PN,H,U2,W0,CT0,1,_Z,N,PN,2024-S2,16614.728742000003,A,F,,,P6M,,,,,S,,,3,,Credit transferssent,Credit transferssent,PN,6
+PAY.H.U2.W0.CT0.1._Z.N.PN,H,U2,W0,CT0,1,_Z,N,PN,2025-S1,16886.2493,A,F,,,P6M,,,,,S,,,3,,Credit transferssent,Credit transferssent,PN,6
+PAY.H.U2.W0.CT0.1._Z.N.PN,H,U2,W0,CT0,1,_Z,N,PN,2025-S2,17786.475747,P,F,,,P6M,,,,,S,,,3,,Credit transferssent,Credit transferssent,PN,6
+PAY.H.U2.W0.CT0.1._Z.N.PN_R_POP,H,U2,W0,CT0,1,_Z,N,PN_R_POP,2022-S1,39.27926600222756,A,F,,,P6M,,,,,S,,,2,,Credit transfers per capitasent,Credit transfers per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CT0.1._Z.N.PN_R_POP,H,U2,W0,CT0,1,_Z,N,PN_R_POP,2022-S2,41.94885470367246,A,F,,,P6M,,,,,S,,,2,,Credit transfers per capitasent,Credit transfers per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CT0.1._Z.N.PN_R_POP,H,U2,W0,CT0,1,_Z,N,PN_R_POP,2023-S1,42.411704268985154,A,F,,,P6M,,,,,S,,,2,,Credit transfers per capitasent,Credit transfers per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CT0.1._Z.N.PN_R_POP,H,U2,W0,CT0,1,_Z,N,PN_R_POP,2023-S2,43.96025576902537,A,F,,,P6M,,,,,S,,,2,,Credit transfers per capitasent,Credit transfers per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CT0.1._Z.N.PN_R_POP,H,U2,W0,CT0,1,_Z,N,PN_R_POP,2024-S1,45.19489888882556,A,F,,,P6M,,,,,S,,,2,,Credit transfers per capitasent,Credit transfers per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CT0.1._Z.N.PN_R_POP,H,U2,W0,CT0,1,_Z,N,PN_R_POP,2024-S2,47.23954346281676,A,F,,,P6M,,,,,S,,,2,,Credit transfers per capitasent,Credit transfers per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CT0.1._Z.N.PN_R_POP,H,U2,W0,CT0,1,_Z,N,PN_R_POP,2025-S1,47.959524874169766,A,F,,,P6M,,,,,S,,,2,,Credit transfers per capitasent,Credit transfers per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CT0.1._Z.N.PN_R_POP,H,U2,W0,CT0,1,_Z,N,PN_R_POP,2025-S2,50.43051031665061,P,F,,,P6M,,,,,S,,,2,,Credit transfers per capitasent,Credit transfers per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CT0.1._Z.N.PN_R_TT,H,U2,W0,CT0,1,_Z,N,PN_R_TT,2022-S1,22.25814766895672,A,F,,,P6M,,,,,S,,,2,,Credit transfers as share of total payment transactionssent,Credit transfers as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.CT0.1._Z.N.PN_R_TT,H,U2,W0,CT0,1,_Z,N,PN_R_TT,2022-S2,21.5815490878476,A,F,,,P6M,,,,,S,,,2,,Credit transfers as share of total payment transactionssent,Credit transfers as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.CT0.1._Z.N.PN_R_TT,H,U2,W0,CT0,1,_Z,N,PN_R_TT,2023-S1,21.751796611766803,A,F,,,P6M,,,,,S,,,2,,Credit transfers as share of total payment transactionssent,Credit transfers as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.CT0.1._Z.N.PN_R_TT,H,U2,W0,CT0,1,_Z,N,PN_R_TT,2023-S2,21.213970829474363,A,F,,,P6M,,,,,S,,,2,,Credit transfers as share of total payment transactionssent,Credit transfers as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.CT0.1._Z.N.PN_R_TT,H,U2,W0,CT0,1,_Z,N,PN_R_TT,2024-S1,21.92347076183349,A,F,,,P6M,,,,,S,,,2,,Credit transfers as share of total payment transactionssent,Credit transfers as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.CT0.1._Z.N.PN_R_TT,H,U2,W0,CT0,1,_Z,N,PN_R_TT,2024-S2,21.27715591500508,A,F,,,P6M,,,,,S,,,2,,Credit transfers as share of total payment transactionssent,Credit transfers as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.CT0.1._Z.N.PN_R_TT,H,U2,W0,CT0,1,_Z,N,PN_R_TT,2025-S1,21.719230466468755,A,F,,,P6M,,,,,S,,,2,,Credit transfers as share of total payment transactionssent,Credit transfers as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.CT0.1._Z.N.PN_R_TT,H,U2,W0,CT0,1,_Z,N,PN_R_TT,2025-S2,21.307867249266497,P,F,,,P6M,,,,,S,,,2,,Credit transfers as share of total payment transactionssent,Credit transfers as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.CW1.1._Z.N.EUR,H,U2,W0,CW1,1,_Z,N,EUR,2022-S1,501661.11951595,A,F,,,P6M,,,,,S,,,3,,Cash withdrawals using cardssent,Cash withdrawals using cardssent,EUR,6
+PAY.H.U2.W0.CW1.1._Z.N.EUR,H,U2,W0,CW1,1,_Z,N,EUR,2022-S2,557241.8647627301,A,F,,,P6M,,,,,S,,,3,,Cash withdrawals using cardssent,Cash withdrawals using cardssent,EUR,6
+PAY.H.U2.W0.CW1.1._Z.N.EUR,H,U2,W0,CW1,1,_Z,N,EUR,2023-S1,536769.565765,A,F,,,P6M,,,,,S,,,3,,Cash withdrawals using cardssent,Cash withdrawals using cardssent,EUR,6
+PAY.H.U2.W0.CW1.1._Z.N.EUR,H,U2,W0,CW1,1,_Z,N,EUR,2023-S2,560415.29760362,A,F,,,P6M,,,,,S,,,3,,Cash withdrawals using cardssent,Cash withdrawals using cardssent,EUR,6
+PAY.H.U2.W0.CW1.1._Z.N.EUR,H,U2,W0,CW1,1,_Z,N,EUR,2024-S1,532249.9730607899,A,F,,,P6M,,,,,S,,,3,,Cash withdrawals using cardssent,Cash withdrawals using cardssent,EUR,6
+PAY.H.U2.W0.CW1.1._Z.N.EUR,H,U2,W0,CW1,1,_Z,N,EUR,2024-S2,563636.75708328,A,F,,,P6M,,,,,S,,,3,,Cash withdrawals using cardssent,Cash withdrawals using cardssent,EUR,6
+PAY.H.U2.W0.CW1.1._Z.N.EUR,H,U2,W0,CW1,1,_Z,N,EUR,2025-S1,523818.11252948,A,F,,,P6M,,,,,S,,,3,,Cash withdrawals using cardssent,Cash withdrawals using cardssent,EUR,6
+PAY.H.U2.W0.CW1.1._Z.N.EUR,H,U2,W0,CW1,1,_Z,N,EUR,2025-S2,551745.1369198702,P,F,,,P6M,,,,,S,,,3,,Cash withdrawals using cardssent,Cash withdrawals using cardssent,EUR,6
+PAY.H.U2.W0.CW1.1._Z.N.EUR_R_PNT,H,U2,W0,CW1,1,_Z,N,EUR_R_PNT,2022-S1,180.90583181025164,A,F,,,P6M,,,,,S,,,2,,"Cash withdrawals using cardssent, average value per cash withdrawal","Cash withdrawals using cardssent, average value per cash withdrawal",EUR_R_PNT,0
+PAY.H.U2.W0.CW1.1._Z.N.EUR_R_PNT,H,U2,W0,CW1,1,_Z,N,EUR_R_PNT,2022-S2,188.0564538869897,A,F,,,P6M,,,,,S,,,2,,"Cash withdrawals using cardssent, average value per cash withdrawal","Cash withdrawals using cardssent, average value per cash withdrawal",EUR_R_PNT,0
+PAY.H.U2.W0.CW1.1._Z.N.EUR_R_PNT,H,U2,W0,CW1,1,_Z,N,EUR_R_PNT,2023-S1,181.99511575362388,A,F,,,P6M,,,,,S,,,2,,"Cash withdrawals using cardssent, average value per cash withdrawal","Cash withdrawals using cardssent, average value per cash withdrawal",EUR_R_PNT,0
+PAY.H.U2.W0.CW1.1._Z.N.EUR_R_PNT,H,U2,W0,CW1,1,_Z,N,EUR_R_PNT,2023-S2,187.71706732139756,A,F,,,P6M,,,,,S,,,2,,"Cash withdrawals using cardssent, average value per cash withdrawal","Cash withdrawals using cardssent, average value per cash withdrawal",EUR_R_PNT,0
+PAY.H.U2.W0.CW1.1._Z.N.EUR_R_PNT,H,U2,W0,CW1,1,_Z,N,EUR_R_PNT,2024-S1,190.5797983416239,A,F,,,P6M,,,,,S,,,2,,"Cash withdrawals using cardssent, average value per cash withdrawal","Cash withdrawals using cardssent, average value per cash withdrawal",EUR_R_PNT,0
+PAY.H.U2.W0.CW1.1._Z.N.EUR_R_PNT,H,U2,W0,CW1,1,_Z,N,EUR_R_PNT,2024-S2,199.49901520872984,A,F,,,P6M,,,,,S,,,2,,"Cash withdrawals using cardssent, average value per cash withdrawal","Cash withdrawals using cardssent, average value per cash withdrawal",EUR_R_PNT,0
+PAY.H.U2.W0.CW1.1._Z.N.EUR_R_PNT,H,U2,W0,CW1,1,_Z,N,EUR_R_PNT,2025-S1,196.68738903410383,A,F,,,P6M,,,,,S,,,2,,"Cash withdrawals using cardssent, average value per cash withdrawal","Cash withdrawals using cardssent, average value per cash withdrawal",EUR_R_PNT,0
+PAY.H.U2.W0.CW1.1._Z.N.EUR_R_PNT,H,U2,W0,CW1,1,_Z,N,EUR_R_PNT,2025-S2,204.47085534879076,P,F,,,P6M,,,,,S,,,2,,"Cash withdrawals using cardssent, average value per cash withdrawal","Cash withdrawals using cardssent, average value per cash withdrawal",EUR_R_PNT,0
+PAY.H.U2.W0.CW1.1._Z.N.EUR_R_POP,H,U2,W0,CW1,1,_Z,N,EUR_R_POP,2022-S1,1455.5632706337929,A,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards per capitasent,Cash withdrawals using cards per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CW1.1._Z.N.EUR_R_POP,H,U2,W0,CW1,1,_Z,N,EUR_R_POP,2022-S2,1616.9135618606133,A,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards per capitasent,Cash withdrawals using cards per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CW1.1._Z.N.EUR_R_POP,H,U2,W0,CW1,1,_Z,N,EUR_R_POP,2023-S1,1536.2042734039917,A,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards per capitasent,Cash withdrawals using cards per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CW1.1._Z.N.EUR_R_POP,H,U2,W0,CW1,1,_Z,N,EUR_R_POP,2023-S2,1599.3577798867177,A,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards per capitasent,Cash withdrawals using cards per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CW1.1._Z.N.EUR_R_POP,H,U2,W0,CW1,1,_Z,N,EUR_R_POP,2024-S1,1516.5137251124247,A,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards per capitasent,Cash withdrawals using cards per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CW1.1._Z.N.EUR_R_POP,H,U2,W0,CW1,1,_Z,N,EUR_R_POP,2024-S2,1602.5505740680296,A,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards per capitasent,Cash withdrawals using cards per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CW1.1._Z.N.EUR_R_POP,H,U2,W0,CW1,1,_Z,N,EUR_R_POP,2025-S1,1487.7233748644378,A,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards per capitasent,Cash withdrawals using cards per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CW1.1._Z.N.EUR_R_POP,H,U2,W0,CW1,1,_Z,N,EUR_R_POP,2025-S2,1564.3789818391904,P,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards per capitasent,Cash withdrawals using cards per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.CW1.1._Z.N.EUR_R_TT,H,U2,W0,CW1,1,_Z,N,EUR_R_TT,2022-S1,0.4368374560362252,A,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards as share of total payment transactionssent,Cash withdrawals using cards as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.CW1.1._Z.N.EUR_R_TT,H,U2,W0,CW1,1,_Z,N,EUR_R_TT,2022-S2,0.4718755581641994,A,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards as share of total payment transactionssent,Cash withdrawals using cards as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.CW1.1._Z.N.EUR_R_TT,H,U2,W0,CW1,1,_Z,N,EUR_R_TT,2023-S1,0.4761055718136741,A,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards as share of total payment transactionssent,Cash withdrawals using cards as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.CW1.1._Z.N.PN,H,U2,W0,CW1,1,_Z,N,PN,2022-S1,2773.05112,A,F,,,P6M,,,,,S,,,3,,Cash withdrawals using cardssent,Cash withdrawals using cardssent,PN,6
+PAY.H.U2.W0.CW1.1._Z.N.PN,H,U2,W0,CW1,1,_Z,N,PN,2022-S2,2963.1626740000006,A,F,,,P6M,,,,,S,,,3,,Cash withdrawals using cardssent,Cash withdrawals using cardssent,PN,6
+PAY.H.U2.W0.CW1.1._Z.N.PN,H,U2,W0,CW1,1,_Z,N,PN,2023-S1,2949.3624789999994,A,F,,,P6M,,,,,S,,,3,,Cash withdrawals using cardssent,Cash withdrawals using cardssent,PN,6
+PAY.H.U2.W0.CW1.1._Z.N.PN,H,U2,W0,CW1,1,_Z,N,PN,2023-S2,2985.425383,A,F,,,P6M,,,,,S,,,3,,Cash withdrawals using cardssent,Cash withdrawals using cardssent,PN,6
+PAY.H.U2.W0.CW1.1._Z.N.PN,H,U2,W0,CW1,1,_Z,N,PN,2024-S1,2792.793243,A,F,,,P6M,,,,,S,,,3,,Cash withdrawals using cardssent,Cash withdrawals using cardssent,PN,6
+PAY.H.U2.W0.CW1.1._Z.N.PN,H,U2,W0,CW1,1,_Z,N,PN,2024-S2,2825.2608490000007,A,F,,,P6M,,,,,S,,,3,,Cash withdrawals using cardssent,Cash withdrawals using cardssent,PN,6
+PAY.H.U2.W0.CW1.1._Z.N.PN,H,U2,W0,CW1,1,_Z,N,PN,2025-S1,2663.2013120000006,A,F,,,P6M,,,,,S,,,3,,Cash withdrawals using cardssent,Cash withdrawals using cardssent,PN,6
+PAY.H.U2.W0.CW1.1._Z.N.PN,H,U2,W0,CW1,1,_Z,N,PN,2025-S2,2698.4047970000006,P,F,,,P6M,,,,,S,,,3,,Cash withdrawals using cardssent,Cash withdrawals using cardssent,PN,6
+PAY.H.U2.W0.CW1.1._Z.N.PN_R_POP,H,U2,W0,CW1,1,_Z,N,PN_R_POP,2022-S1,8.045155160215474,A,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards per capitasent,Cash withdrawals using cards per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CW1.1._Z.N.PN_R_POP,H,U2,W0,CW1,1,_Z,N,PN_R_POP,2022-S2,8.59802218131944,A,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards per capitasent,Cash withdrawals using cards per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CW1.1._Z.N.PN_R_POP,H,U2,W0,CW1,1,_Z,N,PN_R_POP,2023-S1,8.440909345521286,A,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards per capitasent,Cash withdrawals using cards per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CW1.1._Z.N.PN_R_POP,H,U2,W0,CW1,1,_Z,N,PN_R_POP,2023-S2,8.520044568714663,A,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards per capitasent,Cash withdrawals using cards per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CW1.1._Z.N.PN_R_POP,H,U2,W0,CW1,1,_Z,N,PN_R_POP,2024-S1,7.957368715408112,A,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards per capitasent,Cash withdrawals using cards per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CW1.1._Z.N.PN_R_POP,H,U2,W0,CW1,1,_Z,N,PN_R_POP,2024-S2,8.03287461039008,A,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards per capitasent,Cash withdrawals using cards per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CW1.1._Z.N.PN_R_POP,H,U2,W0,CW1,1,_Z,N,PN_R_POP,2025-S1,7.563898133837547,A,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards per capitasent,Cash withdrawals using cards per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CW1.1._Z.N.PN_R_POP,H,U2,W0,CW1,1,_Z,N,PN_R_POP,2025-S2,7.650865347878746,P,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards per capitasent,Cash withdrawals using cards per capitasent,PN_R_POP,0
+PAY.H.U2.W0.CW1.1._Z.N.PN_R_TT,H,U2,W0,CW1,1,_Z,N,PN_R_TT,2022-S1,4.5906390027675625,A,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards as share of total payment transactionssent,Cash withdrawals using cards as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.CW1.1._Z.N.PN_R_TT,H,U2,W0,CW1,1,_Z,N,PN_R_TT,2022-S2,4.555740177240477,A,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards as share of total payment transactionssent,Cash withdrawals using cards as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.CW1.1._Z.N.PN_R_TT,H,U2,W0,CW1,1,_Z,N,PN_R_TT,2023-S1,4.328625179625631,A,F,,,P6M,,,,,S,,,2,,Cash withdrawals using cards as share of total payment transactionssent,Cash withdrawals using cards as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.DD.1._Z.N.EUR,H,U2,W0,DD,1,_Z,N,EUR,2022-S1,5511641.67328214,A,F,,,P6M,,,,,S,,,3,,"Direct debits, received","Direct debits, received",EUR,6
+PAY.H.U2.W0.DD.1._Z.N.EUR,H,U2,W0,DD,1,_Z,N,EUR,2022-S2,5688518.375486789,A,F,,,P6M,,,,,S,,,3,,"Direct debits, received","Direct debits, received",EUR,6
+PAY.H.U2.W0.DD.1._Z.N.EUR,H,U2,W0,DD,1,_Z,N,EUR,2023-S1,5459107.450197351,A,F,,,P6M,,,,,S,,,3,,"Direct debits, received","Direct debits, received",EUR,6
+PAY.H.U2.W0.DD.1._Z.N.EUR,H,U2,W0,DD,1,_Z,N,EUR,2023-S2,5608273.67615973,A,F,,,P6M,,,,,S,,,3,,"Direct debits, received","Direct debits, received",EUR,6
+PAY.H.U2.W0.DD.1._Z.N.EUR,H,U2,W0,DD,1,_Z,N,EUR,2024-S1,5482931.689626111,A,F,,,P6M,,,,,S,,,3,,"Direct debits, received","Direct debits, received",EUR,6
+PAY.H.U2.W0.DD.1._Z.N.EUR,H,U2,W0,DD,1,_Z,N,EUR,2024-S2,5860299.912787071,A,F,,,P6M,,,,,S,,,3,,"Direct debits, received","Direct debits, received",EUR,6
+PAY.H.U2.W0.DD.1._Z.N.EUR,H,U2,W0,DD,1,_Z,N,EUR,2025-S1,6301809.9809968285,A,F,,,P6M,,,,,S,,,3,,"Direct debits, received","Direct debits, received",EUR,6
+PAY.H.U2.W0.DD.1._Z.N.EUR,H,U2,W0,DD,1,_Z,N,EUR,2025-S2,6129478.99789356,P,F,,,P6M,,,,,S,,,3,,"Direct debits, received","Direct debits, received",EUR,6
+PAY.H.U2.W0.DD.1._Z.N.EUR_R_TT,H,U2,W0,DD,1,_Z,N,EUR_R_TT,2022-S1,4.762206841573102,A,F,,,P6M,,,,,S,,,2,,"Direct debits as share of total payment transactions, received","Direct debits as share of total payment transactions, received",EUR_R_TT,0
+PAY.H.U2.W0.DD.1._Z.N.EUR_R_TT,H,U2,W0,DD,1,_Z,N,EUR_R_TT,2022-S2,4.633828172570907,A,F,,,P6M,,,,,S,,,2,,"Direct debits as share of total payment transactions, received","Direct debits as share of total payment transactions, received",EUR_R_TT,0
+PAY.H.U2.W0.DD.1._Z.N.EUR_R_TT,H,U2,W0,DD,1,_Z,N,EUR_R_TT,2023-S1,4.865008626353883,A,F,,,P6M,,,,,S,,,2,,"Direct debits as share of total payment transactions, received","Direct debits as share of total payment transactions, received",EUR_R_TT,0
+PAY.H.U2.W0.DD.1._Z.N.EUR_R_TT,H,U2,W0,DD,1,_Z,N,EUR_R_TT,2023-S2,5.004005963737692,A,F,,,P6M,,,,,S,,,2,,"Direct debits as share of total payment transactions, received","Direct debits as share of total payment transactions, received",EUR_R_TT,0
+PAY.H.U2.W0.DD.1._Z.N.EUR_R_TT,H,U2,W0,DD,1,_Z,N,EUR_R_TT,2024-S1,4.878763178529249,A,F,,,P6M,,,,,S,,,2,,"Direct debits as share of total payment transactions, received","Direct debits as share of total payment transactions, received",EUR_R_TT,0
+PAY.H.U2.W0.DD.1._Z.N.EUR_R_TT,H,U2,W0,DD,1,_Z,N,EUR_R_TT,2024-S2,5.050121330293669,A,F,,,P6M,,,,,S,,,2,,"Direct debits as share of total payment transactions, received","Direct debits as share of total payment transactions, received",EUR_R_TT,0
+PAY.H.U2.W0.DD.1._Z.N.EUR_R_TT,H,U2,W0,DD,1,_Z,N,EUR_R_TT,2025-S1,5.5534490628320246,A,F,,,P6M,,,,,S,,,2,,"Direct debits as share of total payment transactions, received","Direct debits as share of total payment transactions, received",EUR_R_TT,0
+PAY.H.U2.W0.DD.1._Z.N.EUR_R_TT,H,U2,W0,DD,1,_Z,N,EUR_R_TT,2025-S2,5.211833442009482,P,F,,,P6M,,,,,S,,,2,,"Direct debits as share of total payment transactions, received","Direct debits as share of total payment transactions, received",EUR_R_TT,0
+PAY.H.U2.W0.DD.1._Z.N.PN,H,U2,W0,DD,1,_Z,N,PN,2022-S1,12019.557955,A,F,,,P6M,,,,,S,,,3,,"Direct debits, received","Direct debits, received",PN,6
+PAY.H.U2.W0.DD.1._Z.N.PN,H,U2,W0,DD,1,_Z,N,PN,2022-S2,12756.212844,A,F,,,P6M,,,,,S,,,3,,"Direct debits, received","Direct debits, received",PN,6
+PAY.H.U2.W0.DD.1._Z.N.PN,H,U2,W0,DD,1,_Z,N,PN,2023-S1,13092.073033,A,F,,,P6M,,,,,S,,,3,,"Direct debits, received","Direct debits, received",PN,6
+PAY.H.U2.W0.DD.1._Z.N.PN,H,U2,W0,DD,1,_Z,N,PN,2023-S2,13778.048885000002,A,F,,,P6M,,,,,S,,,3,,"Direct debits, received","Direct debits, received",PN,6
+PAY.H.U2.W0.DD.1._Z.N.PN,H,U2,W0,DD,1,_Z,N,PN,2024-S1,14044.427780000002,A,F,,,P6M,,,,,S,,,3,,"Direct debits, received","Direct debits, received",PN,6
+PAY.H.U2.W0.DD.1._Z.N.PN,H,U2,W0,DD,1,_Z,N,PN,2024-S2,14678.277237999995,A,F,,,P6M,,,,,S,,,3,,"Direct debits, received","Direct debits, received",PN,6
+PAY.H.U2.W0.DD.1._Z.N.PN,H,U2,W0,DD,1,_Z,N,PN,2025-S1,14772.529139,A,F,,,P6M,,,,,S,,,3,,"Direct debits, received","Direct debits, received",PN,6
+PAY.H.U2.W0.DD.1._Z.N.PN,H,U2,W0,DD,1,_Z,N,PN,2025-S2,15484.507167000003,P,F,,,P6M,,,,,S,,,3,,"Direct debits, received","Direct debits, received",PN,6
+PAY.H.U2.W0.DD.1._Z.N.PN_R_TT,H,U2,W0,DD,1,_Z,N,PN_R_TT,2022-S1,15.190077874637884,A,F,,,P6M,,,,,S,,,2,,"Direct debits as share of total payment transactions, received","Direct debits as share of total payment transactions, received",PN_R_TT,0
+PAY.H.U2.W0.DD.1._Z.N.PN_R_TT,H,U2,W0,DD,1,_Z,N,PN_R_TT,2022-S2,14.930864692864697,A,F,,,P6M,,,,,S,,,2,,"Direct debits as share of total payment transactions, received","Direct debits as share of total payment transactions, received",PN_R_TT,0
+PAY.H.U2.W0.DD.1._Z.N.PN_R_TT,H,U2,W0,DD,1,_Z,N,PN_R_TT,2023-S1,15.255158127198392,A,F,,,P6M,,,,,S,,,2,,"Direct debits as share of total payment transactions, received","Direct debits as share of total payment transactions, received",PN_R_TT,0
+PAY.H.U2.W0.DD.1._Z.N.PN_R_TT,H,U2,W0,DD,1,_Z,N,PN_R_TT,2023-S2,15.320967970428336,A,F,,,P6M,,,,,S,,,2,,"Direct debits as share of total payment transactions, received","Direct debits as share of total payment transactions, received",PN_R_TT,0
+PAY.H.U2.W0.DD.1._Z.N.PN_R_TT,H,U2,W0,DD,1,_Z,N,PN_R_TT,2024-S1,15.629421160677534,A,F,,,P6M,,,,,S,,,2,,"Direct debits as share of total payment transactions, received","Direct debits as share of total payment transactions, received",PN_R_TT,0
+PAY.H.U2.W0.DD.1._Z.N.PN_R_TT,H,U2,W0,DD,1,_Z,N,PN_R_TT,2024-S2,15.016932370894567,A,F,,,P6M,,,,,S,,,2,,"Direct debits as share of total payment transactions, received","Direct debits as share of total payment transactions, received",PN_R_TT,0
+PAY.H.U2.W0.DD.1._Z.N.PN_R_TT,H,U2,W0,DD,1,_Z,N,PN_R_TT,2025-S1,15.113272100652305,A,F,,,P6M,,,,,S,,,2,,"Direct debits as share of total payment transactions, received","Direct debits as share of total payment transactions, received",PN_R_TT,0
+PAY.H.U2.W0.DD.1._Z.N.PN_R_TT,H,U2,W0,DD,1,_Z,N,PN_R_TT,2025-S2,14.764652425591636,P,F,,,P6M,,,,,S,,,2,,"Direct debits as share of total payment transactions, received","Direct debits as share of total payment transactions, received",PN_R_TT,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR,H,U2,W0,EMP0,1,_Z,N,EUR,2022-S1,223265.61693348,A,F,,,P6M,,,,,S,,,3,,E-money paymentssent,E-money paymentssent,EUR,6
+PAY.H.U2.W0.EMP0.1._Z.N.EUR,H,U2,W0,EMP0,1,_Z,N,EUR,2022-S2,238244.90569714,A,F,,,P6M,,,,,S,,,3,,E-money paymentssent,E-money paymentssent,EUR,6
+PAY.H.U2.W0.EMP0.1._Z.N.EUR,H,U2,W0,EMP0,1,_Z,N,EUR,2023-S1,234353.07635299,A,F,,,P6M,,,,,S,,,3,,E-money paymentssent,E-money paymentssent,EUR,6
+PAY.H.U2.W0.EMP0.1._Z.N.EUR,H,U2,W0,EMP0,1,_Z,N,EUR,2023-S2,249885.17830568,A,F,,,P6M,,,,,S,,,3,,E-money paymentssent,E-money paymentssent,EUR,6
+PAY.H.U2.W0.EMP0.1._Z.N.EUR,H,U2,W0,EMP0,1,_Z,N,EUR,2024-S1,249875.97491868,A,F,,,P6M,,,,,S,,,3,,E-money paymentssent,E-money paymentssent,EUR,6
+PAY.H.U2.W0.EMP0.1._Z.N.EUR,H,U2,W0,EMP0,1,_Z,N,EUR,2024-S2,290861.43777538004,A,F,,,P6M,,,,,S,,,3,,E-money paymentssent,E-money paymentssent,EUR,6
+PAY.H.U2.W0.EMP0.1._Z.N.EUR,H,U2,W0,EMP0,1,_Z,N,EUR,2025-S1,285037.04991819995,A,F,,,P6M,,,,,S,,,3,,E-money paymentssent,E-money paymentssent,EUR,6
+PAY.H.U2.W0.EMP0.1._Z.N.EUR,H,U2,W0,EMP0,1,_Z,N,EUR,2025-S2,324784.8361911999,P,F,,,P6M,,,,,S,,,3,,E-money paymentssent,E-money paymentssent,EUR,6
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_PNT,H,U2,W0,EMP0,1,_Z,N,EUR_R_PNT,2022-S1,54.1695528365544,A,F,,,P6M,,,,,S,,,2,,"E-money paymentssent, average value per e-money payment","E-money paymentssent, average value per e-money payment",EUR_R_PNT,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_PNT,H,U2,W0,EMP0,1,_Z,N,EUR_R_PNT,2022-S2,54.9634232564562,A,F,,,P6M,,,,,S,,,2,,"E-money paymentssent, average value per e-money payment","E-money paymentssent, average value per e-money payment",EUR_R_PNT,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_PNT,H,U2,W0,EMP0,1,_Z,N,EUR_R_PNT,2023-S1,53.90649071963904,A,F,,,P6M,,,,,S,,,2,,"E-money paymentssent, average value per e-money payment","E-money paymentssent, average value per e-money payment",EUR_R_PNT,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_PNT,H,U2,W0,EMP0,1,_Z,N,EUR_R_PNT,2023-S2,55.28277895477162,A,F,,,P6M,,,,,S,,,2,,"E-money paymentssent, average value per e-money payment","E-money paymentssent, average value per e-money payment",EUR_R_PNT,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_PNT,H,U2,W0,EMP0,1,_Z,N,EUR_R_PNT,2024-S1,59.12699376759667,A,F,,,P6M,,,,,S,,,2,,"E-money paymentssent, average value per e-money payment","E-money paymentssent, average value per e-money payment",EUR_R_PNT,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_PNT,H,U2,W0,EMP0,1,_Z,N,EUR_R_PNT,2024-S2,62.60151407562344,A,F,,,P6M,,,,,S,,,2,,"E-money paymentssent, average value per e-money payment","E-money paymentssent, average value per e-money payment",EUR_R_PNT,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_PNT,H,U2,W0,EMP0,1,_Z,N,EUR_R_PNT,2025-S1,60.883183444443,A,F,,,P6M,,,,,S,,,2,,"E-money paymentssent, average value per e-money payment","E-money paymentssent, average value per e-money payment",EUR_R_PNT,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_PNT,H,U2,W0,EMP0,1,_Z,N,EUR_R_PNT,2025-S2,63.12163234218392,P,F,,,P6M,,,,,S,,,2,,"E-money paymentssent, average value per e-money payment","E-money paymentssent, average value per e-money payment",EUR_R_PNT,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_POP,H,U2,W0,EMP0,1,_Z,N,EUR_R_POP,2022-S1,662.3109761029435,A,F,,,P6M,,,,,S,,,2,,E-money payments per capitasent,E-money payments per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_POP,H,U2,W0,EMP0,1,_Z,N,EUR_R_POP,2022-S2,691.3002116772639,A,F,,,P6M,,,,,S,,,2,,E-money payments per capitasent,E-money payments per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_POP,H,U2,W0,EMP0,1,_Z,N,EUR_R_POP,2023-S1,670.7053088334949,A,F,,,P6M,,,,,S,,,2,,E-money payments per capitasent,E-money payments per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_POP,H,U2,W0,EMP0,1,_Z,N,EUR_R_POP,2023-S2,713.1422102689356,A,F,,,P6M,,,,,S,,,2,,E-money payments per capitasent,E-money payments per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_POP,H,U2,W0,EMP0,1,_Z,N,EUR_R_POP,2024-S1,711.9593512816324,A,F,,,P6M,,,,,S,,,2,,E-money payments per capitasent,E-money payments per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_POP,H,U2,W0,EMP0,1,_Z,N,EUR_R_POP,2024-S2,826.9868106070242,A,F,,,P6M,,,,,S,,,2,,E-money payments per capitasent,E-money payments per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_POP,H,U2,W0,EMP0,1,_Z,N,EUR_R_POP,2025-S1,809.5487187679907,A,F,,,P6M,,,,,S,,,2,,E-money payments per capitasent,E-money payments per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_POP,H,U2,W0,EMP0,1,_Z,N,EUR_R_POP,2025-S2,920.8718615881282,P,F,,,P6M,,,,,S,,,2,,E-money payments per capitasent,E-money payments per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_TT,H,U2,W0,EMP0,1,_Z,N,EUR_R_TT,2022-S1,0.1884322383627241,A,F,,,P6M,,,,,S,,,2,,E-money payments as share of total payment transactionssent,E-money payments as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_TT,H,U2,W0,EMP0,1,_Z,N,EUR_R_TT,2022-S2,0.1961083747495523,A,F,,,P6M,,,,,S,,,2,,E-money payments as share of total payment transactionssent,E-money payments as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_TT,H,U2,W0,EMP0,1,_Z,N,EUR_R_TT,2023-S1,0.2077509834823681,A,F,,,P6M,,,,,S,,,2,,E-money payments as share of total payment transactionssent,E-money payments as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_TT,H,U2,W0,EMP0,1,_Z,N,EUR_R_TT,2023-S2,0.2218392545542663,A,F,,,P6M,,,,,S,,,2,,E-money payments as share of total payment transactionssent,E-money payments as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_TT,H,U2,W0,EMP0,1,_Z,N,EUR_R_TT,2024-S1,0.2210685567076108,A,F,,,P6M,,,,,S,,,2,,E-money payments as share of total payment transactionssent,E-money payments as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_TT,H,U2,W0,EMP0,1,_Z,N,EUR_R_TT,2024-S2,0.2489833056743768,A,F,,,P6M,,,,,S,,,2,,E-money payments as share of total payment transactionssent,E-money payments as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_TT,H,U2,W0,EMP0,1,_Z,N,EUR_R_TT,2025-S1,0.2449066351397893,A,F,,,P6M,,,,,S,,,2,,E-money payments as share of total payment transactionssent,E-money payments as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.EMP0.1._Z.N.EUR_R_TT,H,U2,W0,EMP0,1,_Z,N,EUR_R_TT,2025-S2,0.2757071504177328,P,F,,,P6M,,,,,S,,,2,,E-money payments as share of total payment transactionssent,E-money payments as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.EMP0.1._Z.N.PN,H,U2,W0,EMP0,1,_Z,N,PN,2022-S1,4121.607162,A,F,,,P6M,,,,,S,,,3,,E-money paymentssent,E-money paymentssent,PN,6
+PAY.H.U2.W0.EMP0.1._Z.N.PN,H,U2,W0,EMP0,1,_Z,N,PN,2022-S2,4334.608209999999,A,F,,,P6M,,,,,S,,,3,,E-money paymentssent,E-money paymentssent,PN,6
+PAY.H.U2.W0.EMP0.1._Z.N.PN,H,U2,W0,EMP0,1,_Z,N,PN,2023-S1,4347.399974,A,F,,,P6M,,,,,S,,,3,,E-money paymentssent,E-money paymentssent,PN,6
+PAY.H.U2.W0.EMP0.1._Z.N.PN,H,U2,W0,EMP0,1,_Z,N,PN,2023-S2,4520.126937000001,A,F,,,P6M,,,,,S,,,3,,E-money paymentssent,E-money paymentssent,PN,6
+PAY.H.U2.W0.EMP0.1._Z.N.PN,H,U2,W0,EMP0,1,_Z,N,PN,2024-S1,4226.0896250000005,A,F,,,P6M,,,,,S,,,3,,E-money paymentssent,E-money paymentssent,PN,6
+PAY.H.U2.W0.EMP0.1._Z.N.PN,H,U2,W0,EMP0,1,_Z,N,PN,2024-S2,4646.236470000002,A,F,,,P6M,,,,,S,,,3,,E-money paymentssent,E-money paymentssent,PN,6
+PAY.H.U2.W0.EMP0.1._Z.N.PN,H,U2,W0,EMP0,1,_Z,N,PN,2025-S1,4681.704105999999,A,F,,,P6M,,,,,S,,,3,,E-money paymentssent,E-money paymentssent,PN,6
+PAY.H.U2.W0.EMP0.1._Z.N.PN,H,U2,W0,EMP0,1,_Z,N,PN,2025-S2,5145.380817,P,F,,,P6M,,,,,S,,,3,,E-money paymentssent,E-money paymentssent,PN,6
+PAY.H.U2.W0.EMP0.1._Z.N.PN_R_POP,H,U2,W0,EMP0,1,_Z,N,PN_R_POP,2022-S1,12.029901597225903,A,F,,,P6M,,,,,S,,,2,,E-money payments per capitasent,E-money payments per capitasent,PN_R_POP,0
+PAY.H.U2.W0.EMP0.1._Z.N.PN_R_POP,H,U2,W0,EMP0,1,_Z,N,PN_R_POP,2022-S2,12.577459166829843,A,F,,,P6M,,,,,S,,,2,,E-money payments per capitasent,E-money payments per capitasent,PN_R_POP,0
+PAY.H.U2.W0.EMP0.1._Z.N.PN_R_POP,H,U2,W0,EMP0,1,_Z,N,PN_R_POP,2023-S1,12.44201393709247,A,F,,,P6M,,,,,S,,,2,,E-money payments per capitasent,E-money payments per capitasent,PN_R_POP,0
+PAY.H.U2.W0.EMP0.1._Z.N.PN_R_POP,H,U2,W0,EMP0,1,_Z,N,PN_R_POP,2023-S2,12.899898010777951,A,F,,,P6M,,,,,S,,,2,,E-money payments per capitasent,E-money payments per capitasent,PN_R_POP,0
+PAY.H.U2.W0.EMP0.1._Z.N.PN_R_POP,H,U2,W0,EMP0,1,_Z,N,PN_R_POP,2024-S1,12.041189749643706,A,F,,,P6M,,,,,S,,,2,,E-money payments per capitasent,E-money payments per capitasent,PN_R_POP,0
+PAY.H.U2.W0.EMP0.1._Z.N.PN_R_POP,H,U2,W0,EMP0,1,_Z,N,PN_R_POP,2024-S2,13.210332414772164,A,F,,,P6M,,,,,S,,,2,,E-money payments per capitasent,E-money payments per capitasent,PN_R_POP,0
+PAY.H.U2.W0.EMP0.1._Z.N.PN_R_POP,H,U2,W0,EMP0,1,_Z,N,PN_R_POP,2025-S1,13.296754094777558,A,F,,,P6M,,,,,S,,,2,,E-money payments per capitasent,E-money payments per capitasent,PN_R_POP,0
+PAY.H.U2.W0.EMP0.1._Z.N.PN_R_POP,H,U2,W0,EMP0,1,_Z,N,PN_R_POP,2025-S2,14.58884739539148,P,F,,,P6M,,,,,S,,,2,,E-money payments per capitasent,E-money payments per capitasent,PN_R_POP,0
+PAY.H.U2.W0.EMP0.1._Z.N.PN_R_TT,H,U2,W0,EMP0,1,_Z,N,PN_R_TT,2022-S1,6.683411433367879,A,F,,,P6M,,,,,S,,,2,,E-money payments as share of total payment transactionssent,E-money payments as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.EMP0.1._Z.N.PN_R_TT,H,U2,W0,EMP0,1,_Z,N,PN_R_TT,2022-S2,6.470761939194812,A,F,,,P6M,,,,,S,,,2,,E-money payments as share of total payment transactionssent,E-money payments as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.EMP0.1._Z.N.PN_R_TT,H,U2,W0,EMP0,1,_Z,N,PN_R_TT,2023-S1,6.3811667384070265,A,F,,,P6M,,,,,S,,,2,,E-money payments as share of total payment transactionssent,E-money payments as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.EMP0.1._Z.N.PN_R_TT,H,U2,W0,EMP0,1,_Z,N,PN_R_TT,2023-S2,6.225124383754353,A,F,,,P6M,,,,,S,,,2,,E-money payments as share of total payment transactionssent,E-money payments as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.EMP0.1._Z.N.PN_R_TT,H,U2,W0,EMP0,1,_Z,N,PN_R_TT,2024-S1,5.841028034234038,A,F,,,P6M,,,,,S,,,2,,E-money payments as share of total payment transactionssent,E-money payments as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.EMP0.1._Z.N.PN_R_TT,H,U2,W0,EMP0,1,_Z,N,PN_R_TT,2024-S2,5.950063905664025,A,F,,,P6M,,,,,S,,,2,,E-money payments as share of total payment transactionssent,E-money payments as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.EMP0.1._Z.N.PN_R_TT,H,U2,W0,EMP0,1,_Z,N,PN_R_TT,2025-S1,6.021645698078557,A,F,,,P6M,,,,,S,,,2,,E-money payments as share of total payment transactionssent,E-money payments as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.EMP0.1._Z.N.PN_R_TT,H,U2,W0,EMP0,1,_Z,N,PN_R_TT,2025-S2,6.164070553102719,P,F,,,P6M,,,,,S,,,2,,E-money payments as share of total payment transactionssent,E-money payments as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.MREM.1._Z.N.EUR,H,U2,W0,MREM,1,_Z,N,EUR,2022-S1,111838.54044737,A,F,,,P6M,,,,,S,,,3,,Money remittancessent,Money remittancessent,EUR,6
+PAY.H.U2.W0.MREM.1._Z.N.EUR,H,U2,W0,MREM,1,_Z,N,EUR,2022-S2,121583.49588723,A,F,,,P6M,,,,,S,,,3,,Money remittancessent,Money remittancessent,EUR,6
+PAY.H.U2.W0.MREM.1._Z.N.EUR,H,U2,W0,MREM,1,_Z,N,EUR,2023-S1,124114.31722416,A,F,,,P6M,,,,,S,,,3,,Money remittancessent,Money remittancessent,EUR,6
+PAY.H.U2.W0.MREM.1._Z.N.EUR,H,U2,W0,MREM,1,_Z,N,EUR,2023-S2,123658.99929101,A,F,,,P6M,,,,,S,,,3,,Money remittancessent,Money remittancessent,EUR,6
+PAY.H.U2.W0.MREM.1._Z.N.EUR,H,U2,W0,MREM,1,_Z,N,EUR,2024-S1,120343.65843926,A,F,,,P6M,,,,,S,,,3,,Money remittancessent,Money remittancessent,EUR,6
+PAY.H.U2.W0.MREM.1._Z.N.EUR,H,U2,W0,MREM,1,_Z,N,EUR,2024-S2,128230.64215719,A,F,,,P6M,,,,,S,,,3,,Money remittancessent,Money remittancessent,EUR,6
+PAY.H.U2.W0.MREM.1._Z.N.EUR,H,U2,W0,MREM,1,_Z,N,EUR,2025-S1,129417.06724954,A,F,,,P6M,,,,,S,,,3,,Money remittancessent,Money remittancessent,EUR,6
+PAY.H.U2.W0.MREM.1._Z.N.EUR,H,U2,W0,MREM,1,_Z,N,EUR,2025-S2,131851.52487547,P,F,,,P6M,,,,,S,,,3,,Money remittancessent,Money remittancessent,EUR,6
+PAY.H.U2.W0.MREM.1._Z.N.EUR_R_PNT,H,U2,W0,MREM,1,_Z,N,EUR_R_PNT,2022-S1,658.622380780962,A,F,,,P6M,,,,,S,,,2,,"Money remittancessent, average value per money remittance","Money remittancessent, average value per money remittance",EUR_R_PNT,0
+PAY.H.U2.W0.MREM.1._Z.N.EUR_R_PNT,H,U2,W0,MREM,1,_Z,N,EUR_R_PNT,2022-S2,650.0971301947291,A,F,,,P6M,,,,,S,,,2,,"Money remittancessent, average value per money remittance","Money remittancessent, average value per money remittance",EUR_R_PNT,0
+PAY.H.U2.W0.MREM.1._Z.N.EUR_R_PNT,H,U2,W0,MREM,1,_Z,N,EUR_R_PNT,2023-S1,604.8342436540897,A,F,,,P6M,,,,,S,,,2,,"Money remittancessent, average value per money remittance","Money remittancessent, average value per money remittance",EUR_R_PNT,0
+PAY.H.U2.W0.MREM.1._Z.N.EUR_R_PNT,H,U2,W0,MREM,1,_Z,N,EUR_R_PNT,2023-S2,570.1729313130543,A,F,,,P6M,,,,,S,,,2,,"Money remittancessent, average value per money remittance","Money remittancessent, average value per money remittance",EUR_R_PNT,0
+PAY.H.U2.W0.MREM.1._Z.N.EUR_R_PNT,H,U2,W0,MREM,1,_Z,N,EUR_R_PNT,2024-S1,565.3614413404317,A,F,,,P6M,,,,,S,,,2,,"Money remittancessent, average value per money remittance","Money remittancessent, average value per money remittance",EUR_R_PNT,0
+PAY.H.U2.W0.MREM.1._Z.N.EUR_R_PNT,H,U2,W0,MREM,1,_Z,N,EUR_R_PNT,2024-S2,552.666203517166,A,F,,,P6M,,,,,S,,,2,,"Money remittancessent, average value per money remittance","Money remittancessent, average value per money remittance",EUR_R_PNT,0
+PAY.H.U2.W0.MREM.1._Z.N.EUR_R_PNT,H,U2,W0,MREM,1,_Z,N,EUR_R_PNT,2025-S1,513.6413312341111,A,F,,,P6M,,,,,S,,,2,,"Money remittancessent, average value per money remittance","Money remittancessent, average value per money remittance",EUR_R_PNT,0
+PAY.H.U2.W0.MREM.1._Z.N.EUR_R_PNT,H,U2,W0,MREM,1,_Z,N,EUR_R_PNT,2025-S2,435.1008499817735,P,F,,,P6M,,,,,S,,,2,,"Money remittancessent, average value per money remittance","Money remittancessent, average value per money remittance",EUR_R_PNT,0
+PAY.H.U2.W0.MREM.1._Z.N.EUR_R_TT,H,U2,W0,MREM,1,_Z,N,EUR_R_TT,2022-S1,0.0943897533402861,A,F,,,P6M,,,,,S,,,2,,Money remittances as share of total payment transactionssent,Money remittances as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.MREM.1._Z.N.EUR_R_TT,H,U2,W0,MREM,1,_Z,N,EUR_R_TT,2022-S2,0.1000799647952337,A,F,,,P6M,,,,,S,,,2,,Money remittances as share of total payment transactionssent,Money remittances as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.MREM.1._Z.N.EUR_R_TT,H,U2,W0,MREM,1,_Z,N,EUR_R_TT,2023-S1,0.1100257435013307,A,F,,,P6M,,,,,S,,,2,,Money remittances as share of total payment transactionssent,Money remittances as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.MREM.1._Z.N.EUR_R_TT,H,U2,W0,MREM,1,_Z,N,EUR_R_TT,2023-S2,0.1097801014355746,A,F,,,P6M,,,,,S,,,2,,Money remittances as share of total payment transactionssent,Money remittances as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.MREM.1._Z.N.EUR_R_TT,H,U2,W0,MREM,1,_Z,N,EUR_R_TT,2024-S1,0.1064696151310225,A,F,,,P6M,,,,,S,,,2,,Money remittances as share of total payment transactionssent,Money remittances as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.MREM.1._Z.N.EUR_R_TT,H,U2,W0,MREM,1,_Z,N,EUR_R_TT,2024-S2,0.1097680373762759,A,F,,,P6M,,,,,S,,,2,,Money remittances as share of total payment transactionssent,Money remittances as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.MREM.1._Z.N.EUR_R_TT,H,U2,W0,MREM,1,_Z,N,EUR_R_TT,2025-S1,0.111196416321459,A,F,,,P6M,,,,,S,,,2,,Money remittances as share of total payment transactionssent,Money remittances as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.MREM.1._Z.N.EUR_R_TT,H,U2,W0,MREM,1,_Z,N,EUR_R_TT,2025-S2,0.1119276645669753,P,F,,,P6M,,,,,S,,,2,,Money remittances as share of total payment transactionssent,Money remittances as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.MREM.1._Z.N.PN,H,U2,W0,MREM,1,_Z,N,PN,2022-S1,169.80677200000002,A,F,,,P6M,,,,,S,,,3,,Money remittancessent,Money remittancessent,PN,6
+PAY.H.U2.W0.MREM.1._Z.N.PN,H,U2,W0,MREM,1,_Z,N,PN,2022-S2,187.02358500000005,A,F,,,P6M,,,,,S,,,3,,Money remittancessent,Money remittancessent,PN,6
+PAY.H.U2.W0.MREM.1._Z.N.PN,H,U2,W0,MREM,1,_Z,N,PN,2023-S1,205.203853,A,F,,,P6M,,,,,S,,,3,,Money remittancessent,Money remittancessent,PN,6
+PAY.H.U2.W0.MREM.1._Z.N.PN,H,U2,W0,MREM,1,_Z,N,PN,2023-S2,216.879814,A,F,,,P6M,,,,,S,,,3,,Money remittancessent,Money remittancessent,PN,6
+PAY.H.U2.W0.MREM.1._Z.N.PN,H,U2,W0,MREM,1,_Z,N,PN,2024-S1,212.861454,A,F,,,P6M,,,,,S,,,3,,Money remittancessent,Money remittancessent,PN,6
+PAY.H.U2.W0.MREM.1._Z.N.PN,H,U2,W0,MREM,1,_Z,N,PN,2024-S2,232.021863,A,F,,,P6M,,,,,S,,,3,,Money remittancessent,Money remittancessent,PN,6
+PAY.H.U2.W0.MREM.1._Z.N.PN,H,U2,W0,MREM,1,_Z,N,PN,2025-S1,251.959995,A,F,,,P6M,,,,,S,,,3,,Money remittancessent,Money remittancessent,PN,6
+PAY.H.U2.W0.MREM.1._Z.N.PN,H,U2,W0,MREM,1,_Z,N,PN,2025-S2,303.036698,P,F,,,P6M,,,,,S,,,3,,Money remittancessent,Money remittancessent,PN,6
+PAY.H.U2.W0.MREM.1._Z.N.PN_R_TT,H,U2,W0,MREM,1,_Z,N,PN_R_TT,2022-S1,0.2753509679213073,A,F,,,P6M,,,,,S,,,2,,Money remittances as share of total payment transactionssent,Money remittances as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.MREM.1._Z.N.PN_R_TT,H,U2,W0,MREM,1,_Z,N,PN_R_TT,2022-S2,0.2791913448504648,A,F,,,P6M,,,,,S,,,2,,Money remittances as share of total payment transactionssent,Money remittances as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.MREM.1._Z.N.PN_R_TT,H,U2,W0,MREM,1,_Z,N,PN_R_TT,2023-S1,0.301200719783729,A,F,,,P6M,,,,,S,,,2,,Money remittances as share of total payment transactionssent,Money remittances as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.MREM.1._Z.N.PN_R_TT,H,U2,W0,MREM,1,_Z,N,PN_R_TT,2023-S2,0.2986871469082171,A,F,,,P6M,,,,,S,,,2,,Money remittances as share of total payment transactionssent,Money remittances as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.MREM.1._Z.N.PN_R_TT,H,U2,W0,MREM,1,_Z,N,PN_R_TT,2024-S1,0.2942033488515565,A,F,,,P6M,,,,,S,,,2,,Money remittances as share of total payment transactionssent,Money remittances as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.MREM.1._Z.N.PN_R_TT,H,U2,W0,MREM,1,_Z,N,PN_R_TT,2024-S2,0.2971318660329018,A,F,,,P6M,,,,,S,,,2,,Money remittances as share of total payment transactionssent,Money remittances as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.MREM.1._Z.N.PN_R_TT,H,U2,W0,MREM,1,_Z,N,PN_R_TT,2025-S1,0.3240729840305814,A,F,,,P6M,,,,,S,,,2,,Money remittances as share of total payment transactionssent,Money remittances as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.MREM.1._Z.N.PN_R_TT,H,U2,W0,MREM,1,_Z,N,PN_R_TT,2025-S2,0.3630323299841543,P,F,,,P6M,,,,,S,,,2,,Money remittances as share of total payment transactionssent,Money remittances as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.SER.1._Z.N.EUR,H,U2,W0,SER,1,_Z,N,EUR,2022-S1,504499.6653337701,A,F,,,P6M,,,,,S,,,3,,Other payment servicessent,Other payment servicessent,EUR,6
+PAY.H.U2.W0.SER.1._Z.N.EUR,H,U2,W0,SER,1,_Z,N,EUR,2022-S2,525021.74996741,A,F,,,P6M,,,,,S,,,3,,Other payment servicessent,Other payment servicessent,EUR,6
+PAY.H.U2.W0.SER.1._Z.N.EUR,H,U2,W0,SER,1,_Z,N,EUR,2023-S1,527014.67418727,A,F,,,P6M,,,,,S,,,3,,Other payment servicessent,Other payment servicessent,EUR,6
+PAY.H.U2.W0.SER.1._Z.N.EUR,H,U2,W0,SER,1,_Z,N,EUR,2023-S2,514738.20353069,A,F,,,P6M,,,,,S,,,3,,Other payment servicessent,Other payment servicessent,EUR,6
+PAY.H.U2.W0.SER.1._Z.N.EUR,H,U2,W0,SER,1,_Z,N,EUR,2024-S1,507416.6987753201,A,F,,,P6M,,,,,S,,,3,,Other payment servicessent,Other payment servicessent,EUR,6
+PAY.H.U2.W0.SER.1._Z.N.EUR,H,U2,W0,SER,1,_Z,N,EUR,2024-S2,506757.81446609006,A,F,,,P6M,,,,,S,,,3,,Other payment servicessent,Other payment servicessent,EUR,6
+PAY.H.U2.W0.SER.1._Z.N.EUR,H,U2,W0,SER,1,_Z,N,EUR,2025-S1,509512.6118564601,A,F,,,P6M,,,,,S,,,3,,Other payment servicessent,Other payment servicessent,EUR,6
+PAY.H.U2.W0.SER.1._Z.N.EUR,H,U2,W0,SER,1,_Z,N,EUR,2025-S2,517561.80810018,P,F,,,P6M,,,,,S,,,3,,Other payment servicessent,Other payment servicessent,EUR,6
+PAY.H.U2.W0.SER.1._Z.N.EUR_R_TT,H,U2,W0,SER,1,_Z,N,EUR_R_TT,2022-S1,0.4257888093015726,A,F,,,P6M,,,,,S,,,2,,Other payment services as share of total payment transactionssent,Other payment services as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.SER.1._Z.N.EUR_R_TT,H,U2,W0,SER,1,_Z,N,EUR_R_TT,2022-S2,0.4321652200410958,A,F,,,P6M,,,,,S,,,2,,Other payment services as share of total payment transactionssent,Other payment services as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.SER.1._Z.N.EUR_R_TT,H,U2,W0,SER,1,_Z,N,EUR_R_TT,2023-S1,0.4671917201851925,A,F,,,P6M,,,,,S,,,2,,Other payment services as share of total payment transactionssent,Other payment services as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.SER.1._Z.N.EUR_R_TT,H,U2,W0,SER,1,_Z,N,EUR_R_TT,2023-S2,0.4569664360891586,A,F,,,P6M,,,,,S,,,2,,Other payment services as share of total payment transactionssent,Other payment services as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.SER.1._Z.N.EUR_R_TT,H,U2,W0,SER,1,_Z,N,EUR_R_TT,2024-S1,0.4489182174641103,A,F,,,P6M,,,,,S,,,2,,Other payment services as share of total payment transactionssent,Other payment services as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.SER.1._Z.N.EUR_R_TT,H,U2,W0,SER,1,_Z,N,EUR_R_TT,2024-S2,0.4337949945758319,A,F,,,P6M,,,,,S,,,2,,Other payment services as share of total payment transactionssent,Other payment services as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.SER.1._Z.N.EUR_R_TT,H,U2,W0,SER,1,_Z,N,EUR_R_TT,2025-S1,0.4377782445014129,A,F,,,P6M,,,,,S,,,2,,Other payment services as share of total payment transactionssent,Other payment services as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.SER.1._Z.N.EUR_R_TT,H,U2,W0,SER,1,_Z,N,EUR_R_TT,2025-S2,0.4393539210443485,P,F,,,P6M,,,,,S,,,2,,Other payment services as share of total payment transactionssent,Other payment services as share of total payment transactionssent,EUR_R_TT,0
+PAY.H.U2.W0.SER.1._Z.N.PN,H,U2,W0,SER,1,_Z,N,PN,2022-S1,304.180628,A,F,,,P6M,,,,,S,,,3,,Other payment servicessent,Other payment servicessent,PN,6
+PAY.H.U2.W0.SER.1._Z.N.PN,H,U2,W0,SER,1,_Z,N,PN,2022-S2,321.74260400000003,A,F,,,P6M,,,,,S,,,3,,Other payment servicessent,Other payment servicessent,PN,6
+PAY.H.U2.W0.SER.1._Z.N.PN,H,U2,W0,SER,1,_Z,N,PN,2023-S1,323.347305,A,F,,,P6M,,,,,S,,,3,,Other payment servicessent,Other payment servicessent,PN,6
+PAY.H.U2.W0.SER.1._Z.N.PN,H,U2,W0,SER,1,_Z,N,PN,2023-S2,314.9547610000001,A,F,,,P6M,,,,,S,,,3,,Other payment servicessent,Other payment servicessent,PN,6
+PAY.H.U2.W0.SER.1._Z.N.PN,H,U2,W0,SER,1,_Z,N,PN,2024-S1,303.490379,A,F,,,P6M,,,,,S,,,3,,Other payment servicessent,Other payment servicessent,PN,6
+PAY.H.U2.W0.SER.1._Z.N.PN,H,U2,W0,SER,1,_Z,N,PN,2024-S2,307.72593500000005,A,F,,,P6M,,,,,S,,,3,,Other payment servicessent,Other payment servicessent,PN,6
+PAY.H.U2.W0.SER.1._Z.N.PN,H,U2,W0,SER,1,_Z,N,PN,2025-S1,314.10204400000003,A,F,,,P6M,,,,,S,,,3,,Other payment servicessent,Other payment servicessent,PN,6
+PAY.H.U2.W0.SER.1._Z.N.PN,H,U2,W0,SER,1,_Z,N,PN,2025-S2,317.494339,P,F,,,P6M,,,,,S,,,3,,Other payment servicessent,Other payment servicessent,PN,6
+PAY.H.U2.W0.SER.1._Z.N.PN_R_TT,H,U2,W0,SER,1,_Z,N,PN_R_TT,2022-S1,0.4932455246408612,A,F,,,P6M,,,,,S,,,2,,Other payment services as share of total payment transactionssent,Other payment services as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.SER.1._Z.N.PN_R_TT,H,U2,W0,SER,1,_Z,N,PN_R_TT,2022-S2,0.4803017240122445,A,F,,,P6M,,,,,S,,,2,,Other payment services as share of total payment transactionssent,Other payment services as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.SER.1._Z.N.PN_R_TT,H,U2,W0,SER,1,_Z,N,PN_R_TT,2023-S1,0.4746131204764901,A,F,,,P6M,,,,,S,,,2,,Other payment services as share of total payment transactionssent,Other payment services as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.SER.1._Z.N.PN_R_TT,H,U2,W0,SER,1,_Z,N,PN_R_TT,2023-S2,0.4337560846868369,A,F,,,P6M,,,,,S,,,2,,Other payment services as share of total payment transactionssent,Other payment services as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.SER.1._Z.N.PN_R_TT,H,U2,W0,SER,1,_Z,N,PN_R_TT,2024-S1,0.4194647934990998,A,F,,,P6M,,,,,S,,,2,,Other payment services as share of total payment transactionssent,Other payment services as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.SER.1._Z.N.PN_R_TT,H,U2,W0,SER,1,_Z,N,PN_R_TT,2024-S2,0.3940800238004704,A,F,,,P6M,,,,,S,,,2,,Other payment services as share of total payment transactionssent,Other payment services as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.SER.1._Z.N.PN_R_TT,H,U2,W0,SER,1,_Z,N,PN_R_TT,2025-S1,0.4040005902095091,A,F,,,P6M,,,,,S,,,2,,Other payment services as share of total payment transactionssent,Other payment services as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.SER.1._Z.N.PN_R_TT,H,U2,W0,SER,1,_Z,N,PN_R_TT,2025-S2,0.3803523150979851,P,F,,,P6M,,,,,S,,,2,,Other payment services as share of total payment transactionssent,Other payment services as share of total payment transactionssent,PN_R_TT,0
+PAY.H.U2.W0.TOTL.1._Z.N.EUR,H,U2,W0,TOTL,1,_Z,N,EUR,2022-S1,118987552.32020482,A,F,,,P6M,,,,,S,,,3,,"Total payment transactions, incl. cash withdrawalssent","Total payment transactions, incl. cash withdrawalssent",EUR,6
+PAY.H.U2.W0.TOTL.1._Z.N.EUR,H,U2,W0,TOTL,1,_Z,N,EUR,2022-S2,122043591.44131684,A,F,,,P6M,,,,,S,,,3,,"Total payment transactions, incl. cash withdrawalssent","Total payment transactions, incl. cash withdrawalssent",EUR,6
+PAY.H.U2.W0.TOTL.1._Z.N.EUR,H,U2,W0,TOTL,1,_Z,N,EUR,2023-S1,113341567.129036,A,F,,,P6M,,,,,S,,,3,,"Total payment transactions, incl. cash withdrawalssent","Total payment transactions, incl. cash withdrawalssent",EUR,6
+PAY.H.U2.W0.TOTL.1._Z.N.EUR,H,U2,W0,TOTL,1,_Z,N,EUR,2023-S2,113202868.41428278,A,F,,,P6M,,,,,S,,,3,,"Total payment transactions, incl. cash withdrawalssent","Total payment transactions, incl. cash withdrawalssent",EUR,6
+PAY.H.U2.W0.TOTL.1._Z.N.EUR,H,U2,W0,TOTL,1,_Z,N,EUR,2024-S1,113563238.47730576,A,F,,,P6M,,,,,S,,,3,,"Total payment transactions, incl. cash withdrawalssent","Total payment transactions, incl. cash withdrawalssent",EUR,6
+PAY.H.U2.W0.TOTL.1._Z.N.EUR,H,U2,W0,TOTL,1,_Z,N,EUR,2024-S2,117383291.38716993,A,F,,,P6M,,,,,S,,,3,,"Total payment transactions, incl. cash withdrawalssent","Total payment transactions, incl. cash withdrawalssent",EUR,6
+PAY.H.U2.W0.TOTL.1._Z.N.EUR,H,U2,W0,TOTL,1,_Z,N,EUR,2025-S1,116909823.64296548,A,F,,,P6M,,,,,S,,,3,,"Total payment transactions, incl. cash withdrawalssent","Total payment transactions, incl. cash withdrawalssent",EUR,6
+PAY.H.U2.W0.TOTL.1._Z.N.EUR,H,U2,W0,TOTL,1,_Z,N,EUR,2025-S2,118352402.71838188,P,F,,,P6M,,,,,S,,,3,,"Total payment transactions, incl. cash withdrawalssent","Total payment transactions, incl. cash withdrawalssent",EUR,6
+PAY.H.U2.W0.TOTL.1._Z.N.EUR_R_POP,H,U2,W0,TOTL,1,_Z,N,EUR_R_POP,2022-S1,342007.9658109914,A,F,,,P6M,,,,,S,,,2,,"Total payment transactions, incl. cash withdrawals per capitasent","Total payment transactions, incl. cash withdrawals per capitasent",EUR_R_POP,0
+PAY.H.U2.W0.TOTL.1._Z.N.EUR_R_POP,H,U2,W0,TOTL,1,_Z,N,EUR_R_POP,2022-S2,354126.18939473364,A,F,,,P6M,,,,,S,,,2,,"Total payment transactions, incl. cash withdrawals per capitasent","Total payment transactions, incl. cash withdrawals per capitasent",EUR_R_POP,0
+PAY.H.U2.W0.TOTL.1._Z.N.EUR_R_POP,H,U2,W0,TOTL,1,_Z,N,EUR_R_POP,2023-S1,324377.1832141451,A,F,,,P6M,,,,,S,,,2,,"Total payment transactions, incl. cash withdrawals per capitasent","Total payment transactions, incl. cash withdrawals per capitasent",EUR_R_POP,0
+PAY.H.U2.W0.TOTL.1._Z.N.EUR_R_POP,H,U2,W0,TOTL,1,_Z,N,EUR_R_POP,2023-S2,323067.3557236352,A,F,,,P6M,,,,,S,,,2,,"Total payment transactions, incl. cash withdrawals per capitasent","Total payment transactions, incl. cash withdrawals per capitasent",EUR_R_POP,0
+PAY.H.U2.W0.TOTL.1._Z.N.EUR_R_POP,H,U2,W0,TOTL,1,_Z,N,EUR_R_POP,2024-S1,323570.16164541885,A,F,,,P6M,,,,,S,,,2,,"Total payment transactions, incl. cash withdrawals per capitasent","Total payment transactions, incl. cash withdrawals per capitasent",EUR_R_POP,0
+PAY.H.U2.W0.TOTL.1._Z.N.EUR_R_POP,H,U2,W0,TOTL,1,_Z,N,EUR_R_POP,2024-S2,333748.03654033056,A,F,,,P6M,,,,,S,,,2,,"Total payment transactions, incl. cash withdrawals per capitasent","Total payment transactions, incl. cash withdrawals per capitasent",EUR_R_POP,0
+PAY.H.U2.W0.TOTL.1._Z.N.EUR_R_POP,H,U2,W0,TOTL,1,_Z,N,EUR_R_POP,2025-S1,332041.7397272231,A,F,,,P6M,,,,,S,,,2,,"Total payment transactions, incl. cash withdrawals per capitasent","Total payment transactions, incl. cash withdrawals per capitasent",EUR_R_POP,0
+PAY.H.U2.W0.TOTL.1._Z.N.EUR_R_POP,H,U2,W0,TOTL,1,_Z,N,EUR_R_POP,2025-S2,335567.9984718979,P,F,,,P6M,,,,,S,,,2,,"Total payment transactions, incl. cash withdrawals per capitasent","Total payment transactions, incl. cash withdrawals per capitasent",EUR_R_POP,0
+PAY.H.U2.W0.TOTL.1._Z.N.PN,H,U2,W0,TOTL,1,_Z,N,PN,2022-S1,64442.263065,A,F,,,P6M,,,,,S,,,3,,"Total payment transactions, incl. cash withdrawalssent","Total payment transactions, incl. cash withdrawalssent",PN,6
+PAY.H.U2.W0.TOTL.1._Z.N.PN,H,U2,W0,TOTL,1,_Z,N,PN,2022-S2,69950.76399099999,A,F,,,P6M,,,,,S,,,3,,"Total payment transactions, incl. cash withdrawalssent","Total payment transactions, incl. cash withdrawalssent",PN,6
+PAY.H.U2.W0.TOTL.1._Z.N.PN,H,U2,W0,TOTL,1,_Z,N,PN,2023-S1,71077.96892699998,A,F,,,P6M,,,,,S,,,3,,"Total payment transactions, incl. cash withdrawalssent","Total payment transactions, incl. cash withdrawalssent",PN,6
+PAY.H.U2.W0.TOTL.1._Z.N.PN,H,U2,W0,TOTL,1,_Z,N,PN,2023-S2,75596.45543399999,A,F,,,P6M,,,,,S,,,3,,"Total payment transactions, incl. cash withdrawalssent","Total payment transactions, incl. cash withdrawalssent",PN,6
+PAY.H.U2.W0.TOTL.1._Z.N.PN,H,U2,W0,TOTL,1,_Z,N,PN,2024-S1,75144.60529100001,A,F,,,P6M,,,,,S,,,3,,"Total payment transactions, incl. cash withdrawalssent","Total payment transactions, incl. cash withdrawalssent",PN,6
+PAY.H.U2.W0.TOTL.1._Z.N.PN,H,U2,W0,TOTL,1,_Z,N,PN,2024-S2,80912.430057,A,F,,,P6M,,,,,S,,,3,,"Total payment transactions, incl. cash withdrawalssent","Total payment transactions, incl. cash withdrawalssent",PN,6
+PAY.H.U2.W0.TOTL.1._Z.N.PN,H,U2,W0,TOTL,1,_Z,N,PN,2025-S1,80411.11842200001,A,F,,,P6M,,,,,S,,,3,,"Total payment transactions, incl. cash withdrawalssent","Total payment transactions, incl. cash withdrawalssent",PN,6
+PAY.H.U2.W0.TOTL.1._Z.N.PN,H,U2,W0,TOTL,1,_Z,N,PN,2025-S2,86172.15436999997,P,F,,,P6M,,,,,S,,,3,,"Total payment transactions, incl. cash withdrawalssent","Total payment transactions, incl. cash withdrawalssent",PN,6
+PAY.H.U2.W0.TOTL.1._Z.N.PN_R_POP,H,U2,W0,TOTL,1,_Z,N,PN_R_POP,2022-S1,187.06982133625309,A,F,,,P6M,,,,,S,,,2,,"Total payment transactions, incl. cash withdrawals per capitasent","Total payment transactions, incl. cash withdrawals per capitasent",PN_R_POP,0
+PAY.H.U2.W0.TOTL.1._Z.N.PN_R_POP,H,U2,W0,TOTL,1,_Z,N,PN_R_POP,2022-S2,202.9717185870771,A,F,,,P6M,,,,,S,,,2,,"Total payment transactions, incl. cash withdrawals per capitasent","Total payment transactions, incl. cash withdrawals per capitasent",PN_R_POP,0
+PAY.H.U2.W0.TOTL.1._Z.N.PN_R_POP,H,U2,W0,TOTL,1,_Z,N,PN_R_POP,2023-S1,203.4211448909484,A,F,,,P6M,,,,,S,,,2,,"Total payment transactions, incl. cash withdrawals per capitasent","Total payment transactions, incl. cash withdrawals per capitasent",PN_R_POP,0
+PAY.H.U2.W0.TOTL.1._Z.N.PN_R_POP,H,U2,W0,TOTL,1,_Z,N,PN_R_POP,2023-S2,215.7431812572392,A,F,,,P6M,,,,,S,,,2,,"Total payment transactions, incl. cash withdrawals per capitasent","Total payment transactions, incl. cash withdrawals per capitasent",PN_R_POP,0
+PAY.H.U2.W0.TOTL.1._Z.N.PN_R_POP,H,U2,W0,TOTL,1,_Z,N,PN_R_POP,2024-S1,214.10583571592176,A,F,,,P6M,,,,,S,,,2,,"Total payment transactions, incl. cash withdrawals per capitasent","Total payment transactions, incl. cash withdrawals per capitasent",PN_R_POP,0
+PAY.H.U2.W0.TOTL.1._Z.N.PN_R_POP,H,U2,W0,TOTL,1,_Z,N,PN_R_POP,2024-S2,230.05288354167047,A,F,,,P6M,,,,,S,,,2,,"Total payment transactions, incl. cash withdrawals per capitasent","Total payment transactions, incl. cash withdrawals per capitasent",PN_R_POP,0
+PAY.H.U2.W0.TOTL.1._Z.N.PN_R_POP,H,U2,W0,TOTL,1,_Z,N,PN_R_POP,2025-S1,228.37984715289736,A,F,,,P6M,,,,,S,,,2,,"Total payment transactions, incl. cash withdrawals per capitasent","Total payment transactions, incl. cash withdrawals per capitasent",PN_R_POP,0
+PAY.H.U2.W0.TOTL.1._Z.N.PN_R_POP,H,U2,W0,TOTL,1,_Z,N,PN_R_POP,2025-S2,244.32640742207025,P,F,,,P6M,,,,,S,,,2,,"Total payment transactions, incl. cash withdrawals per capitasent","Total payment transactions, incl. cash withdrawals per capitasent",PN_R_POP,0
+PAY.H.U2.W0.TOTL1.1._Z.N.EUR,H,U2,W0,TOTL1,1,_Z,N,EUR,2022-S1,118485891.20068888,A,F,,,P6M,,,,,S,,,3,,Total payment transactionssent,Total payment transactionssent,EUR,6
+PAY.H.U2.W0.TOTL1.1._Z.N.EUR,H,U2,W0,TOTL1,1,_Z,N,EUR,2022-S2,121486349.57655412,A,F,,,P6M,,,,,S,,,3,,Total payment transactionssent,Total payment transactionssent,EUR,6
+PAY.H.U2.W0.TOTL1.1._Z.N.EUR,H,U2,W0,TOTL1,1,_Z,N,EUR,2023-S1,112804797.56327102,A,F,,,P6M,,,,,S,,,3,,Total payment transactionssent,Total payment transactionssent,EUR,6
+PAY.H.U2.W0.TOTL1.1._Z.N.EUR,H,U2,W0,TOTL1,1,_Z,N,EUR,2023-S2,112642453.11667912,A,F,,,P6M,,,,,S,,,3,,Total payment transactionssent,Total payment transactionssent,EUR,6
+PAY.H.U2.W0.TOTL1.1._Z.N.EUR,H,U2,W0,TOTL1,1,_Z,N,EUR,2024-S1,113030988.504245,A,F,,,P6M,,,,,S,,,3,,Total payment transactionssent,Total payment transactionssent,EUR,6
+PAY.H.U2.W0.TOTL1.1._Z.N.EUR,H,U2,W0,TOTL1,1,_Z,N,EUR,2024-S2,116819654.63008666,A,F,,,P6M,,,,,S,,,3,,Total payment transactionssent,Total payment transactionssent,EUR,6
+PAY.H.U2.W0.TOTL1.1._Z.N.EUR,H,U2,W0,TOTL1,1,_Z,N,EUR,2025-S1,116386005.530436,A,F,,,P6M,,,,,S,,,3,,Total payment transactionssent,Total payment transactionssent,EUR,6
+PAY.H.U2.W0.TOTL1.1._Z.N.EUR,H,U2,W0,TOTL1,1,_Z,N,EUR,2025-S2,117800657.58146204,P,F,,,P6M,,,,,S,,,3,,Total payment transactionssent,Total payment transactionssent,EUR,6
+PAY.H.U2.W0.TOTL1.1._Z.N.EUR_R_POP,H,U2,W0,TOTL1,1,_Z,N,EUR_R_POP,2022-S1,340552.40254035767,A,F,,,P6M,,,,,S,,,2,,Total payment transactions per capitasent,Total payment transactions per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.TOTL1.1._Z.N.EUR_R_POP,H,U2,W0,TOTL1,1,_Z,N,EUR_R_POP,2022-S2,352509.275832873,A,F,,,P6M,,,,,S,,,2,,Total payment transactions per capitasent,Total payment transactions per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.TOTL1.1._Z.N.EUR_R_POP,H,U2,W0,TOTL1,1,_Z,N,EUR_R_POP,2023-S1,322840.9789407412,A,F,,,P6M,,,,,S,,,2,,Total payment transactions per capitasent,Total payment transactions per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.TOTL1.1._Z.N.EUR_R_POP,H,U2,W0,TOTL1,1,_Z,N,EUR_R_POP,2023-S2,321467.9979437484,A,F,,,P6M,,,,,S,,,2,,Total payment transactions per capitasent,Total payment transactions per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.TOTL1.1._Z.N.EUR_R_POP,H,U2,W0,TOTL1,1,_Z,N,EUR_R_POP,2024-S1,322053.6479203065,A,F,,,P6M,,,,,S,,,2,,Total payment transactions per capitasent,Total payment transactions per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.TOTL1.1._Z.N.EUR_R_POP,H,U2,W0,TOTL1,1,_Z,N,EUR_R_POP,2024-S2,332145.4859662626,A,F,,,P6M,,,,,S,,,2,,Total payment transactions per capitasent,Total payment transactions per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.TOTL1.1._Z.N.EUR_R_POP,H,U2,W0,TOTL1,1,_Z,N,EUR_R_POP,2025-S1,330554.0163523586,A,F,,,P6M,,,,,S,,,2,,Total payment transactions per capitasent,Total payment transactions per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.TOTL1.1._Z.N.EUR_R_POP,H,U2,W0,TOTL1,1,_Z,N,EUR_R_POP,2025-S2,334003.6194900588,P,F,,,P6M,,,,,S,,,2,,Total payment transactions per capitasent,Total payment transactions per capitasent,EUR_R_POP,0
+PAY.H.U2.W0.TOTL1.1._Z.N.PN,H,U2,W0,TOTL1,1,_Z,N,PN,2022-S1,61669.21194500001,A,F,,,P6M,,,,,S,,,3,,Total payment transactionssent,Total payment transactionssent,PN,6
+PAY.H.U2.W0.TOTL1.1._Z.N.PN,H,U2,W0,TOTL1,1,_Z,N,PN,2022-S2,66987.60131700001,A,F,,,P6M,,,,,S,,,3,,Total payment transactionssent,Total payment transactionssent,PN,6
+PAY.H.U2.W0.TOTL1.1._Z.N.PN,H,U2,W0,TOTL1,1,_Z,N,PN,2023-S1,68128.60644799999,A,F,,,P6M,,,,,S,,,3,,Total payment transactionssent,Total payment transactionssent,PN,6
+PAY.H.U2.W0.TOTL1.1._Z.N.PN,H,U2,W0,TOTL1,1,_Z,N,PN,2023-S2,72611.03005099998,A,F,,,P6M,,,,,S,,,3,,Total payment transactionssent,Total payment transactionssent,PN,6
+PAY.H.U2.W0.TOTL1.1._Z.N.PN,H,U2,W0,TOTL1,1,_Z,N,PN,2024-S1,72351.812048,A,F,,,P6M,,,,,S,,,3,,Total payment transactionssent,Total payment transactionssent,PN,6
+PAY.H.U2.W0.TOTL1.1._Z.N.PN,H,U2,W0,TOTL1,1,_Z,N,PN,2024-S2,78087.16920800002,A,F,,,P6M,,,,,S,,,3,,Total payment transactionssent,Total payment transactionssent,PN,6
+PAY.H.U2.W0.TOTL1.1._Z.N.PN,H,U2,W0,TOTL1,1,_Z,N,PN,2025-S1,77747.91711000002,A,F,,,P6M,,,,,S,,,3,,Total payment transactionssent,Total payment transactionssent,PN,6
+PAY.H.U2.W0.TOTL1.1._Z.N.PN,H,U2,W0,TOTL1,1,_Z,N,PN,2025-S2,83473.74957300001,P,F,,,P6M,,,,,S,,,3,,Total payment transactionssent,Total payment transactionssent,PN,6
+PAY.H.U2.W0.TOTL1.1._Z.N.PN_R_POP,H,U2,W0,TOTL1,1,_Z,N,PN_R_POP,2022-S1,179.02466617603764,A,F,,,P6M,,,,,S,,,2,,Total payment transactions per capitasent,Total payment transactions per capitasent,PN_R_POP,0
+PAY.H.U2.W0.TOTL1.1._Z.N.PN_R_POP,H,U2,W0,TOTL1,1,_Z,N,PN_R_POP,2022-S2,194.37369640575773,A,F,,,P6M,,,,,S,,,2,,Total payment transactions per capitasent,Total payment transactions per capitasent,PN_R_POP,0
+PAY.H.U2.W0.TOTL1.1._Z.N.PN_R_POP,H,U2,W0,TOTL1,1,_Z,N,PN_R_POP,2023-S1,194.98023554542715,A,F,,,P6M,,,,,S,,,2,,Total payment transactions per capitasent,Total payment transactions per capitasent,PN_R_POP,0
+PAY.H.U2.W0.TOTL1.1._Z.N.PN_R_POP,H,U2,W0,TOTL1,1,_Z,N,PN_R_POP,2023-S2,207.22313668852448,A,F,,,P6M,,,,,S,,,2,,Total payment transactions per capitasent,Total payment transactions per capitasent,PN_R_POP,0
+PAY.H.U2.W0.TOTL1.1._Z.N.PN_R_POP,H,U2,W0,TOTL1,1,_Z,N,PN_R_POP,2024-S1,206.1484670005136,A,F,,,P6M,,,,,S,,,2,,Total payment transactions per capitasent,Total payment transactions per capitasent,PN_R_POP,0
+PAY.H.U2.W0.TOTL1.1._Z.N.PN_R_POP,H,U2,W0,TOTL1,1,_Z,N,PN_R_POP,2024-S2,222.02000893128053,A,F,,,P6M,,,,,S,,,2,,Total payment transactions per capitasent,Total payment transactions per capitasent,PN_R_POP,0
+PAY.H.U2.W0.TOTL1.1._Z.N.PN_R_POP,H,U2,W0,TOTL1,1,_Z,N,PN_R_POP,2025-S1,220.81594901905987,A,F,,,P6M,,,,,S,,,2,,Total payment transactions per capitasent,Total payment transactions per capitasent,PN_R_POP,0
+PAY.H.U2.W0.TOTL1.1._Z.N.PN_R_POP,H,U2,W0,TOTL1,1,_Z,N,PN_R_POP,2025-S2,236.67554207419155,P,F,,,P6M,,,,,S,,,2,,Total payment transactions per capitasent,Total payment transactions per capitasent,PN_R_POP,0
